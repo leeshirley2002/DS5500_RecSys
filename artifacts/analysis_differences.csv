@@ -1,1 +1,833 @@
 candidates,split,grouping,group,n_users,model_a,model_b,metric,diff,low,high,excludes_zero
+uniform,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.02522929059102763,0.021332083101356696,0.029215137574354615,True
+uniform,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.025082779031265566,0.02089108330647288,0.029040056260438943,True
+uniform,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.018568313970719574,0.015618069986181753,0.02140568519845618,True
+uniform,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.017814844546020323,0.014980869140032342,0.020679836836670597,True
+uniform,val,all,All users,34127,Behavior-aware SASRec,Popularity,HitRate@5,-0.026928824684267588,-0.030914671667594575,-0.02335321006827439,True
+uniform,val,all,All users,34127,Behavior-aware SASRec,Popularity,HitRate@10,-0.041931608403903066,-0.046005362323087294,-0.038151610162041785,True
+uniform,val,all,All users,34127,Behavior-aware SASRec,Popularity,NDCG@10,-0.019789504532849115,-0.022457370788698465,-0.017259848757961573,True
+uniform,val,all,All users,34127,Behavior-aware SASRec,Popularity,MRR,-0.009530018552312197,-0.012286215273297546,-0.00699468172516845,True
+uniform,val,all,All users,34127,Purchase-only SASRec,Popularity,HitRate@5,-0.05215811527529522,-0.05605605532276497,-0.04814296598001583,True
+uniform,val,all,All users,34127,Purchase-only SASRec,Popularity,HitRate@10,-0.06701438743516863,-0.07108814135435286,-0.06294136607378323,True
+uniform,val,all,All users,34127,Purchase-only SASRec,Popularity,NDCG@10,-0.03835781850356881,-0.04123461749630472,-0.03541579731587843,True
+uniform,val,all,All users,34127,Purchase-only SASRec,Popularity,MRR,-0.02734486309833247,-0.030231720479486097,-0.02444270252496375,True
+uniform,val,all,All users,34127,LightFM,Popularity,HitRate@5,-0.011017669294107305,-0.013742784305681719,-0.008409763530342545,True
+uniform,val,all,All users,34127,LightFM,Popularity,HitRate@10,-0.02915580039265098,-0.03217467108154833,-0.026049755325695197,True
+uniform,val,all,All users,34127,LightFM,Popularity,NDCG@10,-0.009455003633526953,-0.011033499356257965,-0.007926580550141131,True
+uniform,val,all,All users,34127,LightFM,Popularity,MRR,-0.00406528003324101,-0.005550990154880726,-0.002697514558627795,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.0368504248172298,0.029243232562734638,0.04446008693934004,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.036751630112625965,0.028650464335111637,0.04495159059474412,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.03131050479604619,0.026044508505435503,0.036476221573105094,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.030516497499817295,0.02521399657745539,0.03563019429506594,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Popularity,HitRate@5,-0.03951788184153329,-0.04643351116380162,-0.03249851807943097,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Popularity,HitRate@10,-0.053349140486069944,-0.06075874333135744,-0.045937067773167375,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Popularity,NDCG@10,-0.02889163624598709,-0.033720065319505,-0.024151683208074926,True
+uniform,val,history_group,1,10122,Behavior-aware SASRec,Popularity,MRR,-0.017272430418857017,-0.0222330076441407,-0.012755951155082728,True
+uniform,val,history_group,1,10122,Purchase-only SASRec,Popularity,HitRate@5,-0.0763683066587631,-0.08397796878087334,-0.06905749851807944,True
+uniform,val,history_group,1,10122,Purchase-only SASRec,Popularity,HitRate@10,-0.09010077059869591,-0.09780922742541,-0.08239478363959692,True
+uniform,val,history_group,1,10122,Purchase-only SASRec,Popularity,NDCG@10,-0.06020214104203309,-0.0657906543386645,-0.05521723779832217,True
+uniform,val,history_group,1,10122,Purchase-only SASRec,Popularity,MRR,-0.047788927918674416,-0.05324485759582227,-0.042763466280266386,True
+uniform,val,history_group,1,10122,LightFM,Popularity,HitRate@5,-0.01531317921359415,-0.020055325034578148,-0.010571033392610157,True
+uniform,val,history_group,1,10122,LightFM,Popularity,HitRate@10,-0.033096226042284134,-0.03882631890930646,-0.02756372258446947,True
+uniform,val,history_group,1,10122,LightFM,Popularity,NDCG@10,-0.012200405473594243,-0.01507277472303714,-0.009409181650497178,True
+uniform,val,history_group,1,10122,LightFM,Popularity,MRR,-0.006141876271770113,-0.008713255290332669,-0.0038011044689720327,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.026807782495722163,0.020783953355725963,0.03282844286710184,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.0254768996767856,0.019518030293427975,0.03168927054946447,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.0170382346462863,0.012860095919725853,0.02142405415874985,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.015390854224166462,0.011130784505466092,0.01952413960684269,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,HitRate@5,-0.02471639520882185,-0.03061030483554091,-0.019074402687115796,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,HitRate@10,-0.041193992014703085,-0.04696115089676152,-0.03523512263134547,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,NDCG@10,-0.018285335214145004,-0.02204169763726435,-0.01441104376004311,True
+uniform,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,MRR,-0.008121951843493878,-0.012098898812388435,-0.004424358075751354,True
+uniform,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,HitRate@5,-0.05152417770454401,-0.05748146270359338,-0.04544014196083402,True
+uniform,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,HitRate@10,-0.06667089169148868,-0.07237625958552506,-0.06058685594777869,True
+uniform,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,NDCG@10,-0.03532356986043119,-0.03952982978798378,-0.030928572654609243,True
+uniform,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,MRR,-0.02351280606766056,-0.027898712070988235,-0.01915185256876613,True
+uniform,val,history_group,2-5,15779,LightFM,Popularity,HitRate@5,-0.011217440902465303,-0.015210089359274986,-0.007161417073325306,True
+uniform,val,history_group,2-5,15779,LightFM,Popularity,HitRate@10,-0.028645668293301223,-0.033145319728753404,-0.024082641485518728,True
+uniform,val,history_group,2-5,15779,LightFM,Popularity,NDCG@10,-0.009532264841473691,-0.011798785974166675,-0.007160912813198383,True
+uniform,val,history_group,2-5,15779,LightFM,Popularity,MRR,-0.004430195017785509,-0.00643842754245473,-0.0023378076869315276,True
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.007901774860199369,0.0004832239241429615,0.0160497203987357,True
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.009968392900559203,0.0020666180403598345,0.018721128130318503,True
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.005824169322807199,-0.00010447431053859964,0.01184641793420302,False
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.006835269064644325,0.0007836818905328192,0.012691881641484094,True
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,HitRate@5,-0.015681983953318747,-0.023462193046438123,-0.007658643326039387,True
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,HitRate@10,-0.029297349866277658,-0.03732069049355701,-0.020906272793581343,True
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,NDCG@10,-0.011474711252938419,-0.017141403680236544,-0.005869408877924291,True
+uniform,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,MRR,-0.002704002467371179,-0.008375697360401937,0.0030182868825457025,False
+uniform,val,history_group,6+,8226,Purchase-only SASRec,Popularity,HitRate@5,-0.023583758813518114,-0.032096401653294436,-0.015438852419158764,True
+uniform,val,history_group,6+,8226,Purchase-only SASRec,Popularity,HitRate@10,-0.03926574276683686,-0.04741064916119621,-0.03136092876246051,True
+uniform,val,history_group,6+,8226,Purchase-only SASRec,Popularity,NDCG@10,-0.017298880575745586,-0.023408697103731727,-0.011201886511864783,True
+uniform,val,history_group,6+,8226,Purchase-only SASRec,Popularity,MRR,-0.009539271532015541,-0.016148150773553308,-0.003223149778082373,True
+uniform,val,history_group,6+,8226,LightFM,Popularity,HitRate@5,-0.005348893751519572,-0.011184050571359105,0.0,False
+uniform,val,history_group,6+,8226,LightFM,Popularity,HitRate@10,-0.025285679552637975,-0.031610138584974475,-0.01883965475322151,True
+uniform,val,history_group,6+,8226,LightFM,Popularity,NDCG@10,-0.005928616321910605,-0.009427942735709268,-0.002718352647091454,True
+uniform,val,history_group,6+,8226,LightFM,Popularity,MRR,-0.0008100769372625922,-0.004035634114868059,0.0022498309434914243,False
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.03896103896103896,0.03222582972582973,0.045743145743145745,True
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.03520923520923521,0.028186628186628187,0.041992544492544484,True
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.02798828097569697,0.022946760479269433,0.032488000153615894,True
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.023153436737560245,0.018169475936877774,0.0277103151240266,True
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,HitRate@5,-0.046657046657046654,-0.05295935545935546,-0.040596440596440596,True
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,HitRate@10,-0.07479557479557479,-0.08090548340548341,-0.0685894660894661,True
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,NDCG@10,-0.03497647477568783,-0.03938052576533158,-0.030884145756971237,True
+uniform,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,MRR,-0.021977781482080693,-0.02642215294460675,-0.017808136264564647,True
+uniform,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,HitRate@5,-0.08561808561808562,-0.09215969215969216,-0.07926887926887927,True
+uniform,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,HitRate@10,-0.11000481000481001,-0.11678811928811929,-0.10331770081770084,True
+uniform,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,NDCG@10,-0.06296475575138492,-0.06785585789978163,-0.058328186325871535,True
+uniform,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,MRR,-0.045131218219640896,-0.04975499197561086,-0.040197683663266384,True
+uniform,val,target_seen,Seen,20790,LightFM,Popularity,HitRate@5,-0.018085618085618087,-0.022510822510822513,-0.013611111111111117,True
+uniform,val,target_seen,Seen,20790,LightFM,Popularity,HitRate@10,-0.04785954785954786,-0.05295815295815296,-0.043000240500240504,True
+uniform,val,target_seen,Seen,20790,LightFM,Popularity,NDCG@10,-0.01552048624345235,-0.018200423575013815,-0.012969663072350542,True
+uniform,val,target_seen,Seen,20790,LightFM,Popularity,MRR,-0.0066731992157006235,-0.009179150447429198,-0.00432126267866656,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.003823948414186099,0.0027742370848016797,0.004873659743570518,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.009297443203119142,0.007795981105196071,0.011096948339206719,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.0038842685307044268,0.003165827310021756,0.004658826271652098,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.009492933196982996,0.008940973232573566,0.010057255634154733,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,HitRate@5,0.003823948414186099,0.0027742370848016797,0.004873659743570518,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,HitRate@10,0.009297443203119142,0.007795981105196071,0.011096948339206719,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,NDCG@10,0.0038842685307044268,0.003165827310021756,0.004658826271652098,True
+uniform,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,MRR,0.009873819740399054,0.009314624856782139,0.010440175808282031,True
+uniform,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,HitRate@5,0.0,0.0,0.0,False
+uniform,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,HitRate@10,0.0,0.0,0.0,False
+uniform,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,NDCG@10,0.0,0.0,0.0,False
+uniform,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,MRR,0.0003808865434160238,0.0003586667255397543,0.0004029758107902904,True
+uniform,val,target_seen,Unseen,13337,LightFM,Popularity,HitRate@5,0.0,0.0,0.0,False
+uniform,val,target_seen,Unseen,13337,LightFM,Popularity,HitRate@10,0.0,0.0,0.0,False
+uniform,val,target_seen,Unseen,13337,LightFM,Popularity,NDCG@10,0.0,0.0,0.0,False
+uniform,val,target_seen,Unseen,13337,LightFM,Popularity,MRR,0.0,0.0,0.0,False
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,-0.052127659574468084,-0.0675531914893617,-0.03722074468085113,True
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,-0.0010638297872340426,-0.014361702127659574,0.011702127659574468,False
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,-0.11084647613920759,-0.12650651645865663,-0.09599021601162455,True
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.14322190380116168,-0.16120127011305174,-0.125852045646122,True
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,HitRate@5,0.30372340425531913,0.2797872340425532,0.326063829787234,True
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,HitRate@10,0.2425531914893617,0.22232712765957446,0.26382978723404255,True
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,NDCG@10,0.2903725853096647,0.27418540992269913,0.3077180993369553,True
+uniform,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,MRR,0.29447127481924074,0.27702529842945606,0.3135050837884339,True
+uniform,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,HitRate@5,0.3558510638297872,0.3334973404255319,0.3781914893617021,True
+uniform,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,HitRate@10,0.24361702127659574,0.22446808510638297,0.2632978723404255,True
+uniform,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,NDCG@10,0.4012190614488723,0.3819245636074675,0.4200460178077664,True
+uniform,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,MRR,0.43769317862040147,0.4176768562484531,0.4581284805624083,True
+uniform,val,repeat_purchase,Bought before,1880,LightFM,Popularity,HitRate@5,0.013829787234042552,-0.0015957446808510637,0.02925531914893617,False
+uniform,val,repeat_purchase,Bought before,1880,LightFM,Popularity,HitRate@10,-0.018085106382978722,-0.036702127659574466,0.0010638297872340426,False
+uniform,val,repeat_purchase,Bought before,1880,LightFM,Popularity,NDCG@10,0.0269474339431618,0.017505853498679308,0.03681622300711388,True
+uniform,val,repeat_purchase,Bought before,1880,LightFM,Popularity,MRR,0.03929176932945556,0.03070553802819275,0.048236034761738454,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.029739200545787204,0.025676031878934472,0.03398765776661395,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.026607126244301796,0.02226563711352994,0.03088659410177691,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.026113195832804807,0.02323144863660037,0.029028268722899417,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.027203286475275666,0.02427373934754715,0.03000062396458568,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,HitRate@5,-0.04620584860607188,-0.049958135640524697,-0.042391540298322324,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,HitRate@10,-0.05851707135547493,-0.06261125065897603,-0.054608955871864054,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,NDCG@10,-0.03787195340883558,-0.04040967620584672,-0.03530754284650203,True
+uniform,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,MRR,-0.02725329301314636,-0.029726666258666098,-0.02481281073405205,True
+uniform,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,HitRate@5,-0.07594504915185908,-0.08007023909200857,-0.0721609762148417,True
+uniform,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,HitRate@10,-0.08512419759977673,-0.08921760163736162,-0.08109281483548857,True
+uniform,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,NDCG@10,-0.06398514924163998,-0.0666895252083993,-0.06129005585695894,True
+uniform,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,MRR,-0.054456579488422314,-0.05713473719664776,-0.05168334678020247,True
+uniform,val,repeat_purchase,New to user,32247,LightFM,Popularity,HitRate@5,-0.012466275932644898,-0.01513396595032096,-0.009798585914968839,True
+uniform,val,repeat_purchase,New to user,32247,LightFM,Popularity,HitRate@10,-0.029801221819083946,-0.03284026421062424,-0.026731168790895276,True
+uniform,val,repeat_purchase,New to user,32247,LightFM,Popularity,NDCG@10,-0.01157726563136163,-0.013207148316818027,-0.010059816550359622,True
+uniform,val,repeat_purchase,New to user,32247,LightFM,Popularity,MRR,-0.006592995876633272,-0.008098008151692511,-0.005196776981154403,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.01978281000084182,0.016134915958133402,0.02351488621376659,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.02216797149030502,0.018267530936947555,0.02584392625641889,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.017887611405187884,0.015273393851959602,0.020534051448828323,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.018861554444972964,0.01635306097963249,0.021448092605191052,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Popularity,HitRate@5,-0.024581193703173666,-0.02780817689480035,-0.021129724724303394,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Popularity,HitRate@10,-0.0368156691079496,-0.04043620394533771,-0.03336420012907933,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Popularity,NDCG@10,-0.01785980222965614,-0.020165793234222,-0.015600302407572078,True
+uniform,test,all,All users,35637,Behavior-aware SASRec,Popularity,MRR,-0.00785280458600973,-0.010144912601715248,-0.005569915117789838,True
+uniform,test,all,All users,35637,Purchase-only SASRec,Popularity,HitRate@5,-0.04436400370401549,-0.047984538541403596,-0.04060386676768527,True
+uniform,test,all,All users,35637,Purchase-only SASRec,Popularity,HitRate@10,-0.05898364059825462,-0.06251929174734125,-0.055194741420433825,True
+uniform,test,all,All users,35637,Purchase-only SASRec,Popularity,NDCG@10,-0.03574741363484409,-0.038375425676921836,-0.03312832529056919,True
+uniform,test,all,All users,35637,Purchase-only SASRec,Popularity,MRR,-0.02671435903098229,-0.02924289330395614,-0.023994397767213366,True
+uniform,test,all,All users,35637,LightFM,Popularity,HitRate@5,-0.007295788085416842,-0.009625529646154278,-0.004994107248084859,True
+uniform,test,all,All users,35637,LightFM,Popularity,HitRate@10,-0.02256082161798131,-0.02522729185958414,-0.01978210848275669,True
+uniform,test,all,All users,35637,LightFM,Popularity,NDCG@10,-0.007907665226871238,-0.009256440495199149,-0.006592758441577649,True
+uniform,test,all,All users,35637,LightFM,Popularity,MRR,-0.004116559165073279,-0.005330609060296995,-0.002897257130288863,True
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.0023290400426522998,-0.005022869489575441,0.00014030361702724697,False
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.0005612144681089879,-0.003142801021410332,0.0020210736032774887,False
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.0026824304913961165,-0.00426430741506319,-0.001123187536996909,True
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.00326631362687068,-0.00486208155196564,-0.0017045441035025467,True
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.01891292757527289,0.015320453461290233,0.022393158795633746,True
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.020849117490248897,0.017171759687964756,0.024384768639335523,True
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.012581006339930433,0.00998401431893936,0.01509678900198833,True
+uniform,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,MRR,0.0107342221687126,0.008115642675122724,0.01328748422311777,True
+uniform,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.02124196761792519,0.017592670539046496,0.02494598310744451,True
+uniform,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.021410331958357887,0.017762437915649465,0.025114347447877206,True
+uniform,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.01526343683132658,0.012591014306933143,0.017940635221861068,True
+uniform,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.014000535795583413,0.011410807153457462,0.01666104146551298,True
+uniform,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.049751662597861776,0.045568510256194406,0.05401689255549008,True
+uniform,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.0767460785139041,0.07189157336476135,0.08137609787580324,True
+uniform,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.045129490225213266,0.04214754438239196,0.048167648287760996,True
+uniform,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,MRR,0.03790426084752105,0.035122132338582926,0.0408093598188769,True
+uniform,test,all,All users,35637,Full + Category SASRec,Popularity,HitRate@5,0.025170468894688106,0.020792294525352865,0.029604063192749108,True
+uniform,test,all,All users,35637,Full + Category SASRec,Popularity,HitRate@10,0.039930409405954485,0.03482195470999242,0.04489715744871903,True
+uniform,test,all,All users,35637,Full + Category SASRec,Popularity,NDCG@10,0.027269687995556968,0.024075499303964926,0.03042224425453837,True
+uniform,test,all,All users,35637,Full + Category SASRec,Popularity,MRR,0.030051456261511383,0.0270363437554157,0.033054577609875985,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.02449206790982466,0.01818350496335467,0.030707857871787734,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.026440300584469802,0.019665553390852582,0.033307820762593913,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.02127087519817293,0.01675757546226171,0.025952173068247927,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.02197168964762386,0.017524512873800687,0.026583472802788628,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Popularity,HitRate@5,-0.03052231190277391,-0.03655255589572316,-0.024489748585212,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Popularity,HitRate@10,-0.04221170795064477,-0.04861304388162167,-0.035900825679562126,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Popularity,NDCG@10,-0.025852337019188713,-0.029976387289502564,-0.021908220009064474,True
+uniform,test,history_group,1,10779,Behavior-aware SASRec,Popularity,MRR,-0.016424466390839287,-0.020436861190056832,-0.012363768495303809,True
+uniform,test,history_group,1,10779,Purchase-only SASRec,Popularity,HitRate@5,-0.055014379812598574,-0.06141571574357547,-0.04898413581964932,True
+uniform,test,history_group,1,10779,Purchase-only SASRec,Popularity,HitRate@10,-0.06865200853511458,-0.07524120975971797,-0.062157899619630766,True
+uniform,test,history_group,1,10779,Purchase-only SASRec,Popularity,NDCG@10,-0.04712321221736172,-0.05162502994783658,-0.04280369841527511,True
+uniform,test,history_group,1,10779,Purchase-only SASRec,Popularity,MRR,-0.03839615603846337,-0.04284793127773709,-0.03393117631712122,True
+uniform,test,history_group,1,10779,LightFM,Popularity,HitRate@5,-0.00927729845069116,-0.01345208275350218,-0.004914648854253654,True
+uniform,test,history_group,1,10779,LightFM,Popularity,HitRate@10,-0.022265516281658782,-0.02699693849151127,-0.017255775118285556,True
+uniform,test,history_group,1,10779,LightFM,Popularity,NDCG@10,-0.008772813323136506,-0.011204470564316636,-0.00633006457497107,True
+uniform,test,history_group,1,10779,LightFM,Popularity,MRR,-0.005317610329731926,-0.007406483293809907,-0.003142459317991808,True
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,0.0030615084887280824,-0.0012083681232025233,0.007143519807032192,False
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,0.005102514147880138,0.00046386492253455794,0.009372390759810731,True
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,0.001379447514417361,-0.0013134831471505093,0.0038723691910293343,False
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.00010651229184532124,-0.0027082161292686243,0.0025201085131186835,False
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.03154281473234994,0.02523425178587995,0.03804156229705907,True
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.031171722794322294,0.024677613878838482,0.03766815103441876,True
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.02479018060828558,0.020077027188604674,0.029455987474817907,True
+uniform,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,MRR,0.023039416681183058,0.01849111344149864,0.02756053796209059,True
+uniform,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.028481306243621857,0.02217274329715187,0.03488264217459876,True
+uniform,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.026069208646442157,0.019667872715465256,0.03274886353093979,True
+uniform,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.023410733093868222,0.018934470963318267,0.027891990945860253,True
+uniform,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.023145928973028456,0.018774521962607052,0.027670877445595845,True
+uniform,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.03738751275628537,0.02996335467111977,0.044811670841450955,True
+uniform,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.064013359309769,0.05584933667316078,0.0720846089618703,True
+uniform,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.04011501677290762,0.03480526801964241,0.04560949286813649,True
+uniform,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,MRR,0.03509262197065823,0.029923228798424663,0.04044603984568406,True
+uniform,test,history_group,1,10779,Full + Category SASRec,Popularity,HitRate@5,0.006865200853511458,-0.0011155951386956117,0.014750904536598943,False
+uniform,test,history_group,1,10779,Full + Category SASRec,Popularity,HitRate@10,0.02180165135912422,0.01298589850635495,0.03033908525837275,True
+uniform,test,history_group,1,10779,Full + Category SASRec,Popularity,NDCG@10,0.014262679753718966,0.008385119327381499,0.01994219796796403,True
+uniform,test,history_group,1,10779,Full + Category SASRec,Popularity,MRR,0.018668155579818765,0.01309033370656693,0.023950633528068838,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.021041780365047603,0.015948092899157117,0.02625674610393548,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.022921593596507184,0.017341277060214665,0.028257837608392455,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.01865947780981048,0.01473989628249049,0.02243757167124295,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.019361657811833424,0.015368781677650444,0.02316637394002747,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,HitRate@5,-0.02492268510096416,-0.029713176884361165,-0.019889636771572374,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,HitRate@10,-0.0372324298101995,-0.04256867382208478,-0.031955308956400474,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,NDCG@10,-0.016881334930453063,-0.020575224546485832,-0.013275206842610595,True
+uniform,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,MRR,-0.006538495956633216,-0.01014276088819757,-0.0029964976470031987,True
+uniform,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,HitRate@5,-0.04596446546601177,-0.05105815293190225,-0.04038566490813171,True
+uniform,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,HitRate@10,-0.06015402340670669,-0.06549178339700443,-0.05469498514341157,True
+uniform,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,NDCG@10,-0.035540812740263446,-0.03933508307551753,-0.03183068768793637,True
+uniform,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,MRR,-0.0259001537684669,-0.029745808126125147,-0.02229036738248281,True
+uniform,test,history_group,2-5,16491,LightFM,Popularity,HitRate@5,-0.008550118246316173,-0.012127827299739252,-0.0049724091928930935,True
+uniform,test,history_group,2-5,16491,LightFM,Popularity,HitRate@10,-0.024013098053483718,-0.02801528106239767,-0.020192832454065855,True
+uniform,test,history_group,2-5,16491,LightFM,Popularity,NDCG@10,-0.0090771213855642,-0.011140711916151748,-0.007046610440712649,True
+uniform,test,history_group,2-5,16491,LightFM,Popularity,MRR,-0.005036429830707158,-0.0068513139477679175,-0.003256547606377128,True
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,0.0006063913649869626,-0.0031532350979322056,0.0038824207143290197,False
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,0.001394700139470014,-0.002428597416772785,0.005093687465890485,False
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.0006228904870984469,-0.0028073535704691817,0.0014853684740426657,False
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.0014230386564720334,-0.0036023830375326,0.0006437018424798357,False
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.023588624097992845,0.018373658359104966,0.02838063185980231,True
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.024134376326481112,0.018493420653689894,0.029288702928870293,True
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.014048404914551536,0.010104555452548125,0.017856918781818037,True
+uniform,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,MRR,0.011148772223826528,0.0073685515472137995,0.01489737021343734,True
+uniform,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.022982232733005883,0.01800982354011279,0.02801679704081013,True
+uniform,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.022739676187011098,0.017524710448123218,0.027956157904311434,True
+uniform,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.01467129540164994,0.010902572560045386,0.01825135018497369,True
+uniform,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.012571810880298517,0.008875958457595538,0.016349613331407324,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.0486325874719544,0.04226396216117882,0.055122491055727356,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.07337335516342247,0.06658025589715602,0.07998302104178036,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.04125022147173607,0.03675499546874962,0.04574215075437631,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,MRR,0.034247149883520095,0.03000665914560224,0.03832491351777026,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Popularity,HitRate@5,0.023709902370990237,0.017462555333212056,0.03062276393184161,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Popularity,HitRate@10,0.03614092535322297,0.02922654781395913,0.04323722030198289,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Popularity,NDCG@10,0.02436888654128283,0.01968580980360456,0.029312685935695464,True
+uniform,test,history_group,2-5,16491,Full + Category SASRec,Popularity,MRR,0.02770865392688682,0.0232301724616061,0.03225771596780189,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.011234612166845943,0.0037050316720449385,0.018405641209513567,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.015178678140313135,0.007410063344089877,0.02270825863511414,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.01200772024907264,0.006577743683033887,0.017187785796758035,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.013869161475895212,0.008401361733524772,0.018898222802449544,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,HitRate@5,-0.016254332496713278,-0.022947292936536395,-0.008963786303334529,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,HitRate@10,-0.029042667622803872,-0.03657224811760488,-0.021752121429425123,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,NDCG@10,-0.009491733834148247,-0.014397605357222919,-0.004692430714061928,True
+uniform,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,MRR,0.0005994099457473833,-0.004431558933218993,0.005317513712252781,False
+uniform,test,history_group,6+,8367,Purchase-only SASRec,Popularity,HitRate@5,-0.02748894466355922,-0.03477949085693797,-0.0204314569140672,True
+uniform,test,history_group,6+,8367,Purchase-only SASRec,Popularity,HitRate@10,-0.04422134576311701,-0.05139536273455241,-0.03657224811760488,True
+uniform,test,history_group,6+,8367,Purchase-only SASRec,Popularity,NDCG@10,-0.02149945408322085,-0.02688491752702506,-0.015925028714403926,True
+uniform,test,history_group,6+,8367,Purchase-only SASRec,Popularity,MRR,-0.01326975153014786,-0.0187265129404469,-0.007744595021957599,True
+uniform,test,history_group,6+,8367,LightFM,Popularity,HitRate@5,-0.002270825863511414,-0.007532568423568782,0.002748894466355922,False
+uniform,test,history_group,6+,8367,LightFM,Popularity,HitRate@10,-0.020078881319469343,-0.025696187402892316,-0.014222540934624118,True
+uniform,test,history_group,6+,8367,LightFM,Popularity,NDCG@10,-0.0044881680543303,-0.0076015944001837,-0.0014619865368137811,True
+uniform,test,history_group,6+,8367,LightFM,Popularity,MRR,-0.0007562487012481709,-0.0035735784967551487,0.0020692907866401984,False
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.015059160989602008,-0.020915501374447233,-0.008844269152623402,True
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.01171268076969045,-0.018405641209513567,-0.005139237480578463,True
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.011974513344932193,-0.016063355841180054,-0.008137738778797641,True
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.010970024171520102,-0.014876675318674534,-0.007022520552064326,True
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,-0.006573443289111988,-0.013863989482490737,0.0007171029042667623,False
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.0010756543564001434,-0.006576431217879766,0.0081301541771244,False
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,-0.0060399521078615395,-0.011487604948336292,-0.0006406588849250884,True
+uniform,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,MRR,-0.005935317284950527,-0.011581761537644317,-0.00043610246708177886,True
+uniform,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.00848571770049002,0.0016732401099557787,0.015540217521214279,True
+uniform,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.012788335126090594,0.005497788932711844,0.019842834946814852,True
+uniform,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.00593456123707068,0.0006237549709568252,0.011239782390888426,True
+uniform,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.005034706886569609,-0.0006345823741013487,0.010500935061983673,False
+uniform,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.06788574160392016,0.059160989602007885,0.07696904505796581,True
+uniform,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.09979682084379109,0.08963786303334528,0.11007828373371578,True
+uniform,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.05923538604880436,0.052749982808988356,0.06595389547060482,True
+uniform,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,MRR,0.04873443562474673,0.042582924906089205,0.05524247038406814,True
+uniform,test,history_group,6+,8367,Full + Category SASRec,Popularity,HitRate@5,0.051631409107206885,0.0424285885024501,0.060953746862674796,True
+uniform,test,history_group,6+,8367,Full + Category SASRec,Popularity,HitRate@10,0.07075415322098721,0.06071471256125254,0.08127465041233416,True
+uniform,test,history_group,6+,8367,Full + Category SASRec,Popularity,NDCG@10,0.04974365221465633,0.04285624327954423,0.05672848578676863,True
+uniform,test,history_group,6+,8367,Full + Category SASRec,Popularity,MRR,0.04933384557049365,0.04256634155032246,0.056053860005060484,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.03676019412060021,0.029618731522284822,0.04384587493724549,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.03653706699391979,0.029395604395604395,0.04384448039270374,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.03264124396285761,0.02753660740690183,0.037809726467861876,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.02897698224328442,0.023936061578159428,0.03406281346533074,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,HitRate@5,-0.051430802699838234,-0.057958665699782454,-0.044679812573213594,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,HitRate@10,-0.08071623807664417,-0.08746862274781057,-0.0736305572599989,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,NDCG@10,-0.03842087349711541,-0.04329491953525687,-0.03381715113648632,True
+uniform,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,MRR,-0.02450864467764055,-0.029165088998388777,-0.0198115060042652,True
+uniform,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,HitRate@5,-0.08819099682043845,-0.09522368494449712,-0.08099375244045295,True
+uniform,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,HitRate@10,-0.11725330507056396,-0.12422881686841078,-0.11016901879846042,True
+uniform,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,NDCG@10,-0.07106211745997316,-0.07611859670947833,-0.0657818587489747,True
+uniform,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,MRR,-0.053485626920924574,-0.05858455551534709,-0.04817272407936678,True
+uniform,test,target_seen,Seen,17927,LightFM,Popularity,HitRate@5,-0.014503263234227702,-0.019357672784068723,-0.009706030010598539,True
+uniform,test,target_seen,Seen,17927,LightFM,Popularity,HitRate@10,-0.04484855246276566,-0.050149216265967536,-0.039210408880459666,True
+uniform,test,target_seen,Seen,17927,LightFM,Popularity,NDCG@10,-0.015719610960562853,-0.01833008602219964,-0.013061362460138705,True
+uniform,test,target_seen,Seen,17927,LightFM,Popularity,MRR,-0.00818328883615309,-0.010479783878200219,-0.005805224871510566,True
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.004685669660288949,-0.009482902883918112,0.00011295810788195814,False
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.0025101801751547946,-0.007810843978356669,0.0025101801751547946,False
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.005780511658693554,-0.00881051787048746,-0.0027017809453330024,True
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.006055499109493917,-0.009099409322845337,-0.0029274518171473205,True
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.03742957550064149,0.030289507446867852,0.044290734646064596,True
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.03993975567579629,0.032409215150331905,0.04735873263792045,True
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.02451600025030832,0.019250867272820448,0.02954402102017584,True
+uniform,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,MRR,0.01682320129892475,0.011421388154901074,0.02187901597648895,True
+uniform,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.04211524516093044,0.0349193953254867,0.04908796786969376,True
+uniform,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.04244993585095108,0.0354200368159759,0.04981452557594689,True
+uniform,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.030296511909001924,0.02497500395178504,0.03530305687903979,True
+uniform,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.022878700408418762,0.017634413666999915,0.02788948155912646,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.026496346293300607,0.01868550231494394,0.03408406314497685,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.024488202153176774,0.01712500697272271,0.032409215150331905,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.028728132125303247,0.022908961433354504,0.03435379388693265,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,MRR,0.030066547597538032,0.02434300702889975,0.035546738886904496,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,HitRate@5,-0.024934456406537624,-0.033081385619456685,-0.016733139956490218,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,HitRate@10,-0.056228035923467395,-0.06420622524683438,-0.04785658503932618,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,NDCG@10,-0.009692741371811997,-0.01605674983717466,-0.003915173357007249,True
+uniform,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,MRR,0.005557902919897661,-0.00048426668641787156,0.011275483046865938,False
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.0025974025974025974,0.0019198193111236589,0.0033879164313946925,True
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.007622811970638058,0.006324110671936759,0.008865047995482779,True
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.002953203112621802,0.002427723856189199,0.0034917421595450516,True
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.008622182669686243,0.00827358279290132,0.009033971512996232,True
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,HitRate@5,0.0025974025974025974,0.0019198193111236589,0.0033879164313946925,True
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,HitRate@10,0.007622811970638058,0.006324110671936759,0.008865047995482779,True
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,NDCG@10,0.002953203112621802,0.002427723856189199,0.0034917421595450516,True
+uniform,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,MRR,0.00900711892176366,0.008657284668518254,0.00941459089566004,True
+uniform,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,HitRate@5,0.0,0.0,0.0,False
+uniform,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,HitRate@10,0.0,0.0,0.0,False
+uniform,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,NDCG@10,0.0,0.0,0.0,False
+uniform,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,MRR,0.00038493625207743515,0.0003650220679302375,0.00040416163976422873,True
+uniform,test,target_seen,Unseen,17710,LightFM,Popularity,HitRate@5,0.0,0.0,0.0,False
+uniform,test,target_seen,Unseen,17710,LightFM,Popularity,HitRate@10,0.0,0.0,0.0,False
+uniform,test,target_seen,Unseen,17710,LightFM,Popularity,NDCG@10,0.0,0.0,0.0,False
+uniform,test,target_seen,Unseen,17710,LightFM,Popularity,MRR,0.0,0.0,0.0,False
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,5.6465273856578205e-05,-0.0001693958215697346,0.0003387916431394692,False
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,0.001411631846414455,0.0008469791078486731,0.001976284584980237,True
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,0.00045361135423579524,0.00026998932014145793,0.0006451444293072685,True
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.0004429523537488737,-0.0005812354583390276,-0.00029854850376341015,True
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.0001693958215697346,0.0,0.0003952569169960474,False
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.0015245623941276115,0.0009599096555618294,0.0020892151326933938,True
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.0004997733737337023,0.00031801140452387955,0.0006957354412416403,True
+uniform,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,MRR,0.0045706349938222065,0.004447248364702125,0.004705704683053648,True
+uniform,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.00011293054771315641,0.0,0.000282326369282891,False
+uniform,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.00011293054771315641,0.0,0.000282326369282891,False
+uniform,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,4.61620194979071e-05,0.0,0.00011664230879103683,False
+uniform,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.0050135873475710795,0.00489595244106778,0.005136289165442036,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.07329192546583851,0.06945087521174477,0.07735883681535854,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.12964426877470356,0.12461744776962168,0.13489553924336534,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.061731813582473524,0.0592026826855904,0.06449534647142936,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,MRR,0.04583800931914397,0.04389355768761,0.04791233802189989,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,HitRate@5,0.07588932806324111,0.07204968944099378,0.08001129305477131,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,HitRate@10,0.1372670807453416,0.13218520609824957,0.14257481648785997,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,NDCG@10,0.06468501669509535,0.06215242302482838,0.0675146659749572,True
+uniform,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,MRR,0.05484512824090775,0.05287335840494629,0.05696093230363112,True
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,-0.05980861244019139,-0.0805622009569378,-0.03907496012759171,True
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,-0.01594896331738437,-0.0342902711323764,0.0016148325358850586,False
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,-0.09359280831698444,-0.11264612179204372,-0.07462154273901152,True
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.11532627146824707,-0.1359891885159295,-0.09425347821323217,True
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,HitRate@5,0.27751196172248804,0.2503987240829346,0.3022328548644338,True
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,HitRate@10,0.20893141945773525,0.18261562998405104,0.23205741626794257,True
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,NDCG@10,0.2665445594653645,0.24561874041755097,0.2858237785331954,True
+uniform,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,MRR,0.2750746404526909,0.25317027151253,0.2963834234027052,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,HitRate@5,0.3373205741626794,0.3094098883572568,0.3620414673046252,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,HitRate@10,0.22488038277511962,0.20015948963317384,0.24880382775119617,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,NDCG@10,0.36013736778234884,0.3369178099472405,0.3823751876769733,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,MRR,0.39040091192093784,0.36527590899571144,0.41430816852341174,True
+uniform,test,repeat_purchase,Bought before,1254,LightFM,Popularity,HitRate@5,0.019138755980861243,-0.001594896331738437,0.03987240829346093,False
+uniform,test,repeat_purchase,Bought before,1254,LightFM,Popularity,HitRate@10,-0.025518341307814992,-0.04704944178628389,-0.003987240829346092,True
+uniform,test,repeat_purchase,Bought before,1254,LightFM,Popularity,NDCG@10,0.021706280188597486,0.010333071791695892,0.03295490079985973,True
+uniform,test,repeat_purchase,Bought before,1254,LightFM,Popularity,MRR,0.034425379667445216,0.023604985997301698,0.04565566123248739,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,0.04704944178628389,0.02631578947368421,0.0685805422647528,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,0.025518341307814992,0.005582137161084529,0.045454545454545456,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,0.026459743532722048,0.012991517053490352,0.03969225503126162,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,MRR,0.02662063764600571,0.012243387425297902,0.04076532766694279,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,-0.3277511961722488,-0.35566188197767146,-0.29904306220095694,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,-0.24800637958532695,-0.2727272727272727,-0.22248803827751196,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,-0.3693493458644173,-0.39283243941236634,-0.34554630089412514,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,MRR,-0.39666548616280023,-0.42061605182118733,-0.3716564376737982,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,-0.3748006379585327,-0.4011164274322169,-0.34527511961722496,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,-0.27352472089314195,-0.29904306220095694,-0.24720893141945774,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,-0.39580908939713916,-0.41834690420989334,-0.3713034318561108,True
+uniform,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,MRR,-0.42328612380880565,-0.44700279458162534,-0.39854399455761585,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.07814992025518341,0.05661881977671451,0.09968102073365231,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.05342902711323764,0.0358652312599681,0.07097288676236045,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.09106856593636156,0.07184461361614318,0.10875213093044624,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,MRR,0.10055846987625784,0.07973402881197825,0.12130246548480897,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,HitRate@5,0.35566188197767146,0.3269537480063796,0.38197767145135564,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,HitRate@10,0.2623604465709729,0.23604465709728867,0.2878787878787879,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,NDCG@10,0.3576131254017255,0.3343601210046055,0.3786256160664523,True
+uniform,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,MRR,0.3756331103289487,0.35115317768601717,0.3986073047926706,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.02268562952621935,0.01907919611435884,0.026233894657243406,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.02355815373876625,0.01980629962481459,0.027542680976063754,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.021953470880265846,0.01940619105513499,0.0245028801193948,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.023755587359354364,0.02126658571149422,0.02624847569447145,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,HitRate@5,-0.03559898787191344,-0.03900183230084635,-0.03222450047988833,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,HitRate@10,-0.04577843701829393,-0.04915292441031905,-0.04237486548585057,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,NDCG@10,-0.028232459344089265,-0.0304956001580967,-0.026034293824119883,True
+uniform,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,MRR,-0.018171596316764196,-0.020352330149045285,-0.01601593416238341,True
+uniform,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,HitRate@5,-0.0582846173981328,-0.06171727307099439,-0.05473635226710875,True
+uniform,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,HitRate@10,-0.06933659075706018,-0.07279833057033999,-0.06573015734519966,True
+uniform,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,NDCG@10,-0.050185930224355225,-0.05253286888815366,-0.047811056193932555,True
+uniform,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,MRR,-0.04192718367611898,-0.044417139784773005,-0.0395810602388878,True
+uniform,test,repeat_purchase,New to user,34383,LightFM,Popularity,HitRate@5,-0.008259895878777302,-0.010761859058255534,-0.005816100980135536,True
+uniform,test,repeat_purchase,New to user,34383,LightFM,Popularity,HitRate@10,-0.022452956402873512,-0.025071256144024664,-0.019718320100049445,True
+uniform,test,repeat_purchase,New to user,34383,LightFM,Popularity,NDCG@10,-0.008987730594960098,-0.010339106708679267,-0.007582802606483044,True
+uniform,test,repeat_purchase,New to user,34383,LightFM,Popularity,MRR,-0.005522241952962003,-0.006732396552725583,-0.004244484348636211,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.004129947939388651,-0.0068347729982840355,-0.0015400052351452831,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.0015123753017479567,-0.004043422621644418,0.0010179449146380478,False
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.0037452896434841845,-0.0053584341644162215,-0.002151257440855259,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.004356335931387089,-0.005901794274925574,-0.0027521295734213376,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.031556292353779485,0.028211616205683042,0.03513436872873221,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.030654684000814357,0.027018439345025156,0.03417386499142018,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.026510583795773545,0.024103235364332933,0.02892219878794806,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,MRR,0.025592705554330856,0.02327548954300246,0.027967903273449838,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.03568624029316814,0.032254311723817,0.03917633714335573,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.03216705930256231,0.02861879417153826,0.03568624029316814,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.030255873439257758,0.027900339088841312,0.03261130330691441,True
+uniform,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.02994904148571769,0.02764289584274446,0.0323663332952325,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.048715935200535146,0.04467251257889073,0.05299130384201495,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.07759648663583747,0.07297138120582847,0.08239536980484542,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.043454022670265165,0.04039345793235138,0.04659971798252468,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,MRR,0.03561916710578715,0.03281653507949166,0.03854259975465403,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,HitRate@5,0.013116947328621703,0.00889974696797836,0.01779949393595672,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,HitRate@10,0.03181804961754355,0.026873018642934007,0.03684960590989733,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,NDCG@10,0.015221563326175651,0.012104621150740942,0.018467414163970984,True
+uniform,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,MRR,0.01744757078902307,0.014483028756492154,0.02043612254305224,True
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.003897207489670935,0.00023441849561930435,0.007502124417616545,True
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.009640460632343893,0.005713950830720544,0.013508365810062414,True
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.0005890326011057142,-0.001895127710596735,0.003016336872403637,False
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.0005877781644852613,-0.0029920442744534965,0.0018811264774733535,False
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Popularity,HitRate@5,0.016585108565065784,0.012833680077358103,0.02024863011691622,True
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Popularity,HitRate@10,-0.0019046502769068478,-0.005833357751926627,0.001876080522753241,False
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Popularity,NDCG@10,0.012129399730218845,0.009645097408126479,0.01447007178955638,True
+smoothed,val,all,All users,34127,Behavior-aware SASRec,Popularity,MRR,0.016548973605781468,0.014260788233215579,0.018864991365037533,True
+smoothed,val,all,All users,34127,Purchase-only SASRec,Popularity,HitRate@5,0.012687901075394848,0.00884929820962874,0.01646863187505494,True
+smoothed,val,all,All users,34127,Purchase-only SASRec,Popularity,HitRate@10,-0.01154511090925074,-0.015355144020863246,-0.00752922905617254,True
+smoothed,val,all,All users,34127,Purchase-only SASRec,Popularity,NDCG@10,0.011540367129113186,0.009060061741863249,0.014018204680040657,True
+smoothed,val,all,All users,34127,Purchase-only SASRec,Popularity,MRR,0.017136751770266884,0.014698244162482057,0.019624373851398,True
+smoothed,val,all,All users,34127,LightFM,Popularity,HitRate@5,0.005186509215577109,0.0031053125091569725,0.007237671052246022,True
+smoothed,val,all,All users,34127,LightFM,Popularity,HitRate@10,-0.0014944179095730654,-0.004131625985290239,0.0010263134761332629,False
+smoothed,val,all,All users,34127,LightFM,Popularity,NDCG@10,0.005278041683504052,0.004098815610936862,0.006394829592542388,True
+smoothed,val,all,All users,34127,LightFM,Popularity,MRR,0.0058235317326350965,0.004781986859136524,0.0068565035642199415,True
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.013040901007705987,0.005532503457814661,0.019956530329974312,True
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.02015411973918198,0.012544457617071725,0.02756372258446947,True
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.010150799374751553,0.005415134676821114,0.014931026437972476,True
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.00859688217922978,0.004065468745988606,0.013069590344066882,True
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Popularity,HitRate@5,0.005532503457814661,-0.0014819205690574985,0.012055423829282737,False
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Popularity,HitRate@10,-0.01709148389646315,-0.02420717249555424,-0.009877000592768241,True
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Popularity,NDCG@10,0.003180647003577395,-0.001262067540442078,0.007470523102352736,False
+smoothed,val,history_group,1,10122,Behavior-aware SASRec,Popularity,MRR,0.010334945390150974,0.005999736089711705,0.01441676056969554,True
+smoothed,val,history_group,1,10122,Purchase-only SASRec,Popularity,HitRate@5,-0.007508397549891326,-0.014525291444378582,-0.0009879470460383323,True
+smoothed,val,history_group,1,10122,Purchase-only SASRec,Popularity,HitRate@10,-0.03724560363564513,-0.044062438253309626,-0.030129915036554055,True
+smoothed,val,history_group,1,10122,Purchase-only SASRec,Popularity,NDCG@10,-0.006970152371174193,-0.011449218090795025,-0.0026322309936516177,True
+smoothed,val,history_group,1,10122,Purchase-only SASRec,Popularity,MRR,0.0017380632109212256,-0.0026754360274339286,0.0060325468015992945,False
+smoothed,val,history_group,1,10122,LightFM,Popularity,HitRate@5,0.004742145820983995,0.0011830665876309031,0.008397549891325825,True
+smoothed,val,history_group,1,10122,LightFM,Popularity,HitRate@10,-0.006026476980833828,-0.010474708555621418,-0.001679509978265165,True
+smoothed,val,history_group,1,10122,LightFM,Popularity,NDCG@10,0.0018954946095802367,-4.763861071008179e-05,0.0037729498674066225,False
+smoothed,val,history_group,1,10122,LightFM,Popularity,MRR,0.0027842091657168835,0.001145251475416305,0.004417176657760867,True
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.0041193992014703085,-0.0015210089359274986,0.009698016350846052,False
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.009062678243234678,0.003168768616515622,0.01483142150960136,True
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,-0.0012663614811873431,-0.00512171637106664,0.002447953949730827,False
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.003050076095414468,-0.006863734659362282,0.0005731256695717501,False
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,HitRate@5,0.01945623930540592,0.014067748273021104,0.025413524304455287,True
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,HitRate@10,0.004309525318461246,-0.0016477596805881236,0.010140059572849991,False
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,NDCG@10,0.014931337455173178,0.011359001160702199,0.018740100716077703,True
+smoothed,val,history_group,2-5,15779,Behavior-aware SASRec,Popularity,MRR,0.01773451691039375,0.014283561859057794,0.02137089922506104,True
+smoothed,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,HitRate@5,0.015336840103935611,0.00956809683756892,0.02097724824133342,True
+smoothed,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,HitRate@10,-0.004753152924773433,-0.01071202230813106,0.0012041320742759364,False
+smoothed,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,NDCG@10,0.01619769893636043,0.012204445624926645,0.020057176027808495,True
+smoothed,val,history_group,2-5,15779,Purchase-only SASRec,Popularity,MRR,0.02078459300580821,0.017124650570184433,0.024623640765713134,True
+smoothed,val,history_group,2-5,15779,LightFM,Popularity,HitRate@5,0.00259839026554281,-0.0004436276063121871,0.005513657392737182,False
+smoothed,val,history_group,2-5,15779,LightFM,Popularity,HitRate@10,-0.0008238798402940618,-0.004563026807782496,0.0029152671271943723,False
+smoothed,val,history_group,2-5,15779,LightFM,Popularity,NDCG@10,0.005240643727123441,0.003585332290143225,0.006882956995462146,True
+smoothed,val,history_group,2-5,15779,LightFM,Popularity,MRR,0.005691573715591216,0.004272925217626059,0.007124337795569273,True
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,-0.007780209093119377,-0.015928154631655728,0.00024313153415998054,False
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,-0.002188183807439825,-0.010089958667639193,0.005959761731096507,False
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,-0.007617621916076541,-0.012989461149164945,-0.002235355394103183,True
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.007166252872356822,-0.012494268477160984,-0.0018151978707560067,True
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,HitRate@5,0.024677850717238027,0.016776075857038657,0.03221492827619742,True
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,HitRate@10,0.004862630683199611,-0.0029175784099197666,0.012885971310478968,False
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,NDCG@10,0.01776610040332926,0.012818373195279538,0.022874817902086137,True
+smoothed,val,history_group,6+,8226,Behavior-aware SASRec,Popularity,MRR,0.021921172219341156,0.01682493359183,0.02695908829346444,True
+smoothed,val,history_group,6+,8226,Purchase-only SASRec,Popularity,HitRate@5,0.032458059810357404,0.024434719183078046,0.040602966204716755,True
+smoothed,val,history_group,6+,8226,Purchase-only SASRec,Popularity,HitRate@10,0.007050814490639436,-0.0015803549720398735,0.015317286652078774,False
+smoothed,val,history_group,6+,8226,Purchase-only SASRec,Popularity,NDCG@10,0.025383722319405767,0.019708104794100643,0.03097661464343218,True
+smoothed,val,history_group,6+,8226,Purchase-only SASRec,Popularity,MRR,0.02908742509169806,0.02374196728626262,0.03442939533138086,True
+smoothed,val,history_group,6+,8226,LightFM,Popularity,HitRate@5,0.010697787503039144,0.005832117675662533,0.015560418186238755,True
+smoothed,val,history_group,6+,8226,LightFM,Popularity,HitRate@10,0.0027960126428397763,-0.0026774860199367855,0.008144906394359348,False
+smoothed,val,history_group,6+,8226,LightFM,Popularity,NDCG@10,0.009511963861474772,0.006963894220498763,0.012075501508340906,True
+smoothed,val,history_group,6+,8226,LightFM,Popularity,MRR,0.0098165038422002,0.007391972094596085,0.012221506439666395,True
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.0061087061087061086,-0.0001443001443001443,0.012651515151515145,False
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.014478114478114479,0.0075986050986050985,0.021308321308321308,True
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.0005089869703456974,-0.003695418961803423,0.0049992793074658875,False
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.004178423567962204,-0.008186105729474702,7.816024238819275e-05,False
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,HitRate@5,0.026936026936026935,0.02116281866281866,0.03343073593073592,True
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,HitRate@10,-0.004473304473304474,-0.011112313612313613,0.0023581048581048513,False
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,NDCG@10,0.019452618957610884,0.015614004491226305,0.023684802493152537,True
+smoothed,val,target_seen,Seen,20790,Behavior-aware SASRec,Popularity,MRR,0.023762475451247336,0.020016588801181547,0.027792712490210304,True
+smoothed,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,HitRate@5,0.020827320827320826,0.01443001443001443,0.0273256373256373,True
+smoothed,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,HitRate@10,-0.01895141895141895,-0.025204425204425205,-0.012602212602212602,True
+smoothed,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,NDCG@10,0.018943631987265307,0.014854487549061254,0.023084493768386456,True
+smoothed,val,target_seen,Seen,20790,Purchase-only SASRec,Popularity,MRR,0.02794089901920943,0.023997558136350346,0.032092033625768075,True
+smoothed,val,target_seen,Seen,20790,LightFM,Popularity,HitRate@5,0.008513708513708513,0.005194805194805195,0.01192881192881193,True
+smoothed,val,target_seen,Seen,20790,LightFM,Popularity,HitRate@10,-0.002453102453102453,-0.006639009139009139,0.0019721019721019722,False
+smoothed,val,target_seen,Seen,20790,LightFM,Popularity,NDCG@10,0.008663960006394553,0.006905921003916174,0.010540936281165748,True
+smoothed,val,target_seen,Seen,20790,LightFM,Popularity,MRR,0.009559387563234148,0.00789882963385883,0.011266389516876366,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.000449876284021894,0.00014995876134063133,0.00082664767189022,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.0020994226587688386,0.001349628852065682,0.002924195846142311,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.0007138094372383393,0.0004630098769252032,0.000992230311320951,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.005009396457865008,0.004837244853813702,0.005197441572919086,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,HitRate@5,0.000449876284021894,0.00014995876134063133,0.00082664767189022,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,HitRate@10,0.0020994226587688386,0.001349628852065682,0.002924195846142311,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,NDCG@10,0.0007138094372383393,0.0004630098769252032,0.000992230311320951,True
+smoothed,val,target_seen,Unseen,13337,Behavior-aware SASRec,Popularity,MRR,0.0053044131073763994,0.00513339550272417,0.005494394721490232,True
+smoothed,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,HitRate@5,0.0,0.0,0.0,False
+smoothed,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,HitRate@10,0.0,0.0,0.0,False
+smoothed,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,NDCG@10,0.0,0.0,0.0,False
+smoothed,val,target_seen,Unseen,13337,Purchase-only SASRec,Popularity,MRR,0.00029501664951141606,0.000280616082444557,0.0003100092499701533,True
+smoothed,val,target_seen,Unseen,13337,LightFM,Popularity,HitRate@5,0.0,0.0,0.0,False
+smoothed,val,target_seen,Unseen,13337,LightFM,Popularity,HitRate@10,0.0,0.0,0.0,False
+smoothed,val,target_seen,Unseen,13337,LightFM,Popularity,NDCG@10,0.0,0.0,0.0,False
+smoothed,val,target_seen,Unseen,13337,LightFM,Popularity,MRR,0.0,0.0,0.0,False
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,-0.10106382978723404,-0.11808510638297873,-0.08404255319148936,True
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,-0.04468085106382979,-0.05797872340425532,-0.031914893617021274,True
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,-0.13460982783481742,-0.14994701486651335,-0.1190131992050048,True
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.1577256146473409,-0.1768392891016477,-0.13948263716527776,True
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,HitRate@5,0.4372340425531915,0.41329787234042553,0.4627659574468085,True
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,HitRate@10,0.36542553191489363,0.3436037234042553,0.38831117021276584,True
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,NDCG@10,0.3641605723513303,0.3482729812387161,0.38107324333338927,True
+smoothed,val,repeat_purchase,Bought before,1880,Behavior-aware SASRec,Popularity,MRR,0.3458866194621025,0.32815981330982985,0.36349616620223546,True
+smoothed,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,HitRate@5,0.5382978723404256,0.5154255319148936,0.5622340425531915,True
+smoothed,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,HitRate@10,0.4101063829787234,0.3872340425531915,0.43351063829787234,True
+smoothed,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,NDCG@10,0.4987704001861469,0.48151541870347775,0.517208516593494,True
+smoothed,val,repeat_purchase,Bought before,1880,Purchase-only SASRec,Popularity,MRR,0.503612234109443,0.4852682491752567,0.5218783821124655,True
+smoothed,val,repeat_purchase,Bought before,1880,LightFM,Popularity,HitRate@5,0.05638297872340425,0.043617021276595745,0.06968085106382979,True
+smoothed,val,repeat_purchase,Bought before,1880,LightFM,Popularity,HitRate@10,0.030851063829787233,0.015425531914893617,0.045744680851063826,True
+smoothed,val,repeat_purchase,Bought before,1880,LightFM,Popularity,NDCG@10,0.06408877284355854,0.05617646706964506,0.07204027144058606,True
+smoothed,val,repeat_purchase,Bought before,1880,LightFM,Popularity,MRR,0.07079271592153263,0.06194784211112918,0.07900719702466637,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.010016435637423637,0.006077309517164388,0.013706701398579713,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.012807392935776972,0.008464353273172699,0.016872887400378313,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.00847112574525975,0.005859897682937625,0.011014710589633029,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.00857335721517075,0.00612315012169008,0.010933597713939381,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,HitRate@5,-0.00793872298198282,-0.011504946196545416,-0.004464756411449131,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,HitRate@10,-0.023319998759574533,-0.027259124879833785,-0.019318076100102343,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,NDCG@10,-0.00839401654192096,-0.01072749378825583,-0.006108664534325438,True
+smoothed,val,repeat_purchase,New to user,32247,Behavior-aware SASRec,Popularity,MRR,-0.002651410126344878,-0.004839657664734099,-0.0005876407891072195,True
+smoothed,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,HitRate@5,-0.017955158619406456,-0.02146013582658852,-0.014388160138927656,True
+smoothed,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,HitRate@10,-0.03612739169535151,-0.040035507178962385,-0.03231230812168574,True
+smoothed,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,NDCG@10,-0.016865142287180602,-0.019040751448686794,-0.014663384697061178,True
+smoothed,val,repeat_purchase,New to user,32247,Purchase-only SASRec,Popularity,MRR,-0.011224767341515663,-0.013314987709544592,-0.00923729470270641,True
+smoothed,val,repeat_purchase,New to user,32247,LightFM,Popularity,HitRate@5,0.002201755202034298,0.00018606381989022235,0.0041562005767978374,True
+smoothed,val,repeat_purchase,New to user,32247,LightFM,Popularity,HitRate@10,-0.0033801593946723727,-0.005923806865754953,-0.0007442552795608894,True
+smoothed,val,repeat_purchase,New to user,32247,LightFM,Popularity,NDCG@10,0.0018493762392487194,0.0006985685814841607,0.0029518249991893914,True
+smoothed,val,repeat_purchase,New to user,32247,LightFM,Popularity,MRR,0.0020358284958959935,0.001001886063321118,0.0029798089220576408,True
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.0041249263406010605,0.0007569380138619975,0.007576395319471336,True
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.00883912787271656,0.005218593035328451,0.012374779021803181,True
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.0034333571522141837,0.0012518778283305157,0.0055810231403946664,True
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.003972736342547764,0.0019273646663023156,0.00610854781075695,True
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Popularity,HitRate@5,0.010073799702556332,0.006818054269439066,0.013188540000561215,True
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Popularity,HitRate@10,-0.0012346718298397732,-0.004771024497011533,0.0021613772203047357,False
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Popularity,NDCG@10,0.009139213746256425,0.007067457451130826,0.011137050314923815,True
+smoothed,test,all,All users,35637,Behavior-aware SASRec,Popularity,MRR,0.01335381846419261,0.011382263745212298,0.015299492306986994,True
+smoothed,test,all,All users,35637,Purchase-only SASRec,Popularity,HitRate@5,0.005948873361955271,0.0026075427224513848,0.009260740241883432,True
+smoothed,test,all,All users,35637,Purchase-only SASRec,Popularity,HitRate@10,-0.010073799702556332,-0.013749754468670203,-0.006621629205600924,True
+smoothed,test,all,All users,35637,Purchase-only SASRec,Popularity,NDCG@10,0.005705856594042195,0.0035080428267754878,0.007885194029902528,True
+smoothed,test,all,All users,35637,Purchase-only SASRec,Popularity,MRR,0.009381082121644756,0.007209695056559836,0.011438106526852197,True
+smoothed,test,all,All users,35637,LightFM,Popularity,HitRate@5,0.003339226085248478,0.0015994612341106154,0.0051631731066026886,True
+smoothed,test,all,All users,35637,LightFM,Popularity,HitRate@10,-0.0003928501276762915,-0.0026096472767067934,0.0016562841990066465,False
+smoothed,test,all,All users,35637,LightFM,Popularity,NDCG@10,0.004346650563926322,0.0034215890770135276,0.005261513758521912,True
+smoothed,test,all,All users,35637,LightFM,Popularity,MRR,0.004579738594372413,0.0037167025020667806,0.005407775110341588,True
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.0030305581277885346,-0.005949574880040407,-0.00022378426915846273,True
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.0009540645957852793,-0.0041529870640065105,0.002357100766057749,False
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.00026957427269323623,-0.0021606504758676973,0.001464649162133225,False
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase + remove SASRec,MRR,0.0007593652627524013,-0.0009431052547428992,0.0024108666430016816,False
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.0017397648511378624,-0.0017131071639026852,0.00505093021298089,False
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.008670763532283863,0.0051631731066026886,0.01254384488032101,True
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.0001878192430245587,-0.0020033576695805987,0.002391058327794982,False
+smoothed,test,all,All users,35637,Purchase + add SASRec,Purchase-only SASRec,MRR,0.0007311084559267443,-0.0013340289448398699,0.002881277264684315,False
+smoothed,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.004770322978926397,0.0015433397872997166,0.008137609787580324,True
+smoothed,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.009624828128069142,0.006061116255577069,0.013132418553750316,True
+smoothed,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.00045739351571779535,-0.0016937825639181127,0.0026076516041618476,False
+smoothed,test,all,All users,35637,Purchase + remove SASRec,Purchase-only SASRec,MRR,-2.825680682566363e-05,-0.002039207452233624,0.002029340919720956,False
+smoothed,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.06594270000280607,0.062098380896259506,0.06975965990403232,True
+smoothed,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.08735303196116397,0.08305903976204507,0.09198305132306311,True
+smoothed,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.057333691916232034,0.05468826422238612,0.06012036967481961,True
+smoothed,test,all,All users,35637,Full + Category SASRec,Behavior-aware SASRec,MRR,0.050704488725191336,0.048235929725794026,0.0532834043486981,True
+smoothed,test,all,All users,35637,Full + Category SASRec,Popularity,HitRate@5,0.07601649970536241,0.07203187698178859,0.07997516625978617,True
+smoothed,test,all,All users,35637,Full + Category SASRec,Popularity,HitRate@10,0.08611836013132418,0.08151640149283049,0.09072102028790302,True
+smoothed,test,all,All users,35637,Full + Category SASRec,Popularity,NDCG@10,0.0664729056624881,0.06360127311749621,0.0692464711193554,True
+smoothed,test,all,All users,35637,Full + Category SASRec,Popularity,MRR,0.06405830718938543,0.061362707343045594,0.06657172826276414,True
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.008627887559142778,0.002317005288060117,0.01456535856758512,True
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.014101493645050561,0.007700157714073661,0.020502829576027462,True
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.006356077054224001,0.0023032951508431656,0.01015001038312355,True
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.006021519873682787,0.0020634166392353133,0.009558931828248126,True
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Popularity,HitRate@5,0.0025048705816866127,-0.003154281473234994,0.008071249652101308,False
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Popularity,HitRate@10,-0.006679654884497634,-0.012895444846460711,-0.0006494108915483811,True
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Popularity,NDCG@10,0.002844732585656589,-0.0008511805186538359,0.00644563420736266,False
+smoothed,test,history_group,1,10779,Behavior-aware SASRec,Popularity,MRR,0.006874527620130116,0.0033743169457393176,0.010252622639014383,True
+smoothed,test,history_group,1,10779,Purchase-only SASRec,Popularity,HitRate@5,-0.006123016977456165,-0.011596623063363948,-0.00027831895352073476,True
+smoothed,test,history_group,1,10779,Purchase-only SASRec,Popularity,HitRate@10,-0.020781148529548196,-0.02690416550700436,-0.014658131552092031,True
+smoothed,test,history_group,1,10779,Purchase-only SASRec,Popularity,NDCG@10,-0.0035113444685674093,-0.007024906762099483,0.00022779813497832266,False
+smoothed,test,history_group,1,10779,Purchase-only SASRec,Popularity,MRR,0.0008530077464473724,-0.0026302002459719334,0.00445223264186326,False
+smoothed,test,history_group,1,10779,LightFM,Popularity,HitRate@5,-9.277298450691158e-05,-0.003154281473234994,0.0030615084887280824,False
+smoothed,test,history_group,1,10779,LightFM,Popularity,HitRate@10,-0.0021337786436589666,-0.006123016977456165,0.001577140736617497,False
+smoothed,test,history_group,1,10779,LightFM,Popularity,NDCG@10,0.0021049121921580065,0.0004528082942036357,0.003789235993215673,True
+smoothed,test,history_group,1,10779,LightFM,Popularity,MRR,0.0022913020451886027,0.0008846087305032944,0.0036782275653456627,True
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.0008349568605622043,-0.005937471008442341,0.004177103627423681,False
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.0013915947676036739,-0.007143519807032192,0.004174784302811021,False
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,0.000270733496532112,-0.002817573466279252,0.003359084176828759,False
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase + remove SASRec,MRR,0.001858881159468911,-0.0011093538669566202,0.004878022384644589,False
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.007050746822525281,0.0008349568605622043,0.0128026718619538,True
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.012338806939419241,0.005937471008442341,0.018740142870396142,True
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.004640618248487828,0.0007949093496615767,0.00847500441328752,True
+smoothed,test,history_group,1,10779,Purchase + add SASRec,Purchase-only SASRec,MRR,0.005532571933531275,0.0018597648688239905,0.009322105074120112,True
+smoothed,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.007885703683087485,0.0018554596901382318,0.013544855738009091,True
+smoothed,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.013730401707022916,0.007885703683087485,0.019667872715465256,True
+smoothed,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.0043698847519557165,0.0005580649823705337,0.008025395501314017,True
+smoothed,test,history_group,1,10779,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.0036736907740623783,2.3559614997833515e-06,0.007155574401135007,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.055756563688653865,0.048705816866128585,0.06271453752667223,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.0737545226829947,0.06577604601540031,0.0816402263660822,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.04919412427308001,0.04451037728332475,0.05400737115153503,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Behavior-aware SASRec,MRR,0.04417925958210146,0.03981413992897807,0.04884853700011318,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Popularity,HitRate@5,0.05826143427034048,0.05102514147880137,0.06521940810835884,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Popularity,HitRate@10,0.06707486779849708,0.058722979868262366,0.07505334446609148,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Popularity,NDCG@10,0.052038856858736604,0.047223639973575884,0.05691769988577711,True
+smoothed,test,history_group,1,10779,Full + Category SASRec,Popularity,MRR,0.05105378720223139,0.04659738850630055,0.055612652321426606,True
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.00454793523740222,-0.0003653507974046449,0.00921866472621429,False
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.009762900976290097,0.004728336668485841,0.014494269601600865,True
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.00346806827056012,0.0002645757358237175,0.0064506087662953415,True
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.0035327420666850695,0.0004551314129972078,0.006567347955256025,True
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,HitRate@5,0.009035231338305742,0.004366017827906131,0.013825723121702747,True
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,HitRate@10,-0.004305378691407434,-0.009277787884300528,0.0004259899339033329,False
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,NDCG@10,0.0077643619719893735,0.004688565866453957,0.010759793567141528,True
+smoothed,test,history_group,2-5,16491,Behavior-aware SASRec,Popularity,MRR,0.012609662956776652,0.009760148416171547,0.015442129699520283,True
+smoothed,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,HitRate@5,0.004487296100903523,-0.0003062276393184159,0.009520344430295313,False
+smoothed,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,HitRate@10,-0.014068279667697532,-0.018858771451094537,-0.00891243708689589,True
+smoothed,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,NDCG@10,0.004296293701429237,0.001158512214854465,0.007536070997530895,True
+smoothed,test,history_group,2-5,16491,Purchase-only SASRec,Popularity,MRR,0.009076920890091541,0.0058926256427326565,0.012382030458615155,True
+smoothed,test,history_group,2-5,16491,LightFM,Popularity,HitRate@5,0.002364926323449154,-0.0003031956824934813,0.004851130919895701,False
+smoothed,test,history_group,2-5,16491,LightFM,Popularity,HitRate@10,-0.0035777090534230794,-0.006730944151355285,-0.0004244739554908738,True
+smoothed,test,history_group,2-5,16491,LightFM,Popularity,NDCG@10,0.0030218367047219583,0.0016495180525352563,0.004391727020311155,True
+smoothed,test,history_group,2-5,16491,LightFM,Popularity,MRR,0.003962300314177468,0.0027190128034671923,0.005261307134299686,True
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.004851130919895701,-0.00909587047480444,-0.0006063913649869626,True
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.0016978958219634951,-0.006427748468861803,0.003031956824934813,False
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.0006933524775348356,-0.003248574977566874,0.0018409204807274628,False
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase + remove SASRec,MRR,0.00038067180819715597,-0.0020557473195470613,0.0027266369573334007,False
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.0024255654599478504,-0.0024862045964465468,0.00745861378933964,False
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.010672488023770542,0.005518161421381359,0.015705536353162332,True
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.00018425292684322485,-0.0031177164056168417,0.0034291912409087147,False
+smoothed,test,history_group,2-5,16491,Purchase + add SASRec,Purchase-only SASRec,MRR,-0.00033445563043101603,-0.0034768723265813533,0.002849082640487946,False
+smoothed,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.007276696379843551,0.00230277120853799,0.011885270753744466,True
+smoothed,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.012370383845734037,0.007275180401431084,0.017101752471044805,True
+smoothed,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.0008776054043780614,-0.002231050889119929,0.003934700628911588,False
+smoothed,test,history_group,2-5,16491,Purchase + remove SASRec,Purchase-only SASRec,MRR,-0.0007151274386281684,-0.003691304212654381,0.002368106957819226,False
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.061851919228670185,0.05578800557880056,0.06755351403796009,True
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.08392456491419562,0.07743617730883512,0.09029319022497119,True
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.05565486146995801,0.05158239418584896,0.05950342172726406,True
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Behavior-aware SASRec,MRR,0.04981069766211733,0.04593930473373736,0.053387901413915646,True
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Popularity,HitRate@5,0.07088715056697592,0.06476108180219513,0.07725425989933904,True
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Popularity,HitRate@10,0.07961918622278819,0.07325056091201261,0.08641228548905462,True
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Popularity,NDCG@10,0.06341922344194723,0.05935879306843102,0.06751472987562662,True
+smoothed,test,history_group,2-5,16491,Full + Category SASRec,Popularity,MRR,0.062420360618894145,0.05858939845423266,0.0661015015364746,True
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,-0.002509860164933668,-0.010278474961156926,0.0047806860284450815,False
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.0002390343014222541,-0.0070515118919564955,0.007410063344089877,False
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,-0.0004003250369105013,-0.005190009486944024,0.004085880445967967,False
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.0022005489302312263,-0.002495808449753152,0.006555914528474834,False
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,HitRate@5,0.02187163858013625,0.014939643838890881,0.028923150472092745,True
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,HitRate@10,0.011832197920401577,0.004422134576311701,0.0190032269630692,True
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,NDCG@10,0.01995801296216944,0.015691012739627325,0.024431372656126445,True
+smoothed,test,history_group,6+,8367,Behavior-aware SASRec,Popularity,MRR,0.02316762801133556,0.018984421443132164,0.02735986348079639,True
+smoothed,test,history_group,6+,8367,Purchase-only SASRec,Popularity,HitRate@5,0.024381498745069917,0.017329986853113422,0.031316481415083045,True
+smoothed,test,history_group,6+,8367,Purchase-only SASRec,Popularity,HitRate@10,0.011593163618979323,0.004422134576311701,0.018525158360224694,True
+smoothed,test,history_group,6+,8367,Purchase-only SASRec,Popularity,NDCG@10,0.020358337999079885,0.015752521539117346,0.025139594976667807,True
+smoothed,test,history_group,6+,8367,Purchase-only SASRec,Popularity,MRR,0.020967079081104442,0.016697005937173916,0.025551905819098265,True
+smoothed,test,history_group,6+,8367,LightFM,Popularity,HitRate@5,0.00968088920760129,0.005494801003944066,0.013983506633201864,True
+smoothed,test,history_group,6+,8367,LightFM,Popularity,HitRate@10,0.008127166248356639,0.0032269630692004303,0.013027369427512848,True
+smoothed,test,history_group,6+,8367,LightFM,Popularity,NDCG@10,0.009845778478522854,0.007462747772760478,0.012207196735211239,True
+smoothed,test,history_group,6+,8367,LightFM,Popularity,MRR,0.0087448195364482,0.006449177391244772,0.0109065005856111,True
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.002270825863511414,-0.008246683399067766,0.004066571052946081,False
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,0.0010756543564001434,-0.005856340384845225,0.00777160272499102,False
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.00013039070252915703,-0.003974446317092272,0.0038823572397974964,False
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase + remove SASRec,MRR,8.927465780002522e-05,-0.0035329717675014645,0.0037591399197551747,False
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,-0.006453926138400861,-0.013747460260547387,0.0008366200549778894,False
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.0,-0.007410063344089877,0.007652085574279893,False
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,-0.0055415829751829385,-0.010582413760946395,-0.0008281153926730401,True
+smoothed,test,history_group,6+,8367,Purchase + add SASRec,Purchase-only SASRec,MRR,-0.0033543173211705835,-0.00809683351629988,0.0012354881448340116,False
+smoothed,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,-0.004183100274889447,-0.011832197920401577,0.003107445918489303,False
+smoothed,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,-0.0010756543564001434,-0.008366200549778893,0.006095374686267479,False
+smoothed,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,-0.005411192272653788,-0.010078560323384129,-0.0009058120088115909,True
+smoothed,test,history_group,6+,8367,Purchase + remove SASRec,Purchase-only SASRec,MRR,-0.003443591978970593,-0.007931167582027502,0.0008563816162837273,False
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.08712800286841162,0.07876180231863272,0.0956167084976694,True
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.11162901876419266,0.10218716385801363,0.12059280506752719,True
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.07112859959102942,0.06509765841715418,0.0769791959612862,True
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Behavior-aware SASRec,MRR,0.06087240474700644,0.055438957175107356,0.06636411701977962,True
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Popularity,HitRate@5,0.10899964144854786,0.09991335006573443,0.11808593283136129,True
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Popularity,HitRate@10,0.12346121668459424,0.11389984462770407,0.13278654236882992,True
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Popularity,NDCG@10,0.09108661255319857,0.08490507840299438,0.09710016913734212,True
+smoothed,test,history_group,6+,8367,Full + Category SASRec,Popularity,MRR,0.0840400327583423,0.07837648733553042,0.08935227280995373,True
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.00792101299715513,0.001338762760082557,0.01483795392424834,True
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.01662297093769175,0.00964885368438668,0.023373961064316388,True
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.006438996446815297,0.0019348943701134314,0.010897191079264798,True
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.0031589409105156263,-0.0011162392513821488,0.007453274123190347,False
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,HitRate@5,0.019746750711217717,0.013108718692475037,0.025938528476599543,True
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,HitRate@10,-0.0034026886818764993,-0.010208066045629497,0.0032353433368661794,False
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,NDCG@10,0.017781642257150718,0.01385623032871458,0.021977239724623104,True
+smoothed,test,target_seen,Seen,17927,Behavior-aware SASRec,Popularity,MRR,0.02151242898237964,0.017810350679279253,0.02536764675781676,True
+smoothed,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,HitRate@5,0.011825737714062588,0.005295085625034864,0.018855636749037757,True
+smoothed,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,HitRate@10,-0.02002565961956825,-0.02677525520165114,-0.012994366040051334,True
+smoothed,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,NDCG@10,0.011342645810335344,0.006836116634955881,0.01602634622953905,True
+smoothed,test,target_seen,Seen,17927,Purchase-only SASRec,Popularity,MRR,0.018353488071864023,0.013844076392865634,0.022762538140348922,True
+smoothed,test,target_seen,Seen,17927,LightFM,Popularity,HitRate@5,0.006638032018742679,0.0031237797735259665,0.010376805935181562,True
+smoothed,test,target_seen,Seen,17927,LightFM,Popularity,HitRate@10,-0.0007809449433814916,-0.0049659731131812355,0.003904724716907458,False
+smoothed,test,target_seen,Seen,17927,LightFM,Popularity,NDCG@10,0.008640686458785202,0.0067599030018275,0.010659645564308828,True
+smoothed,test,target_seen,Seen,17927,LightFM,Popularity,MRR,0.009104041071436923,0.007399741808450418,0.01085176416545528,True
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.0075305405254643834,-0.01316728956322865,-0.001952362358453729,True
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.006582250237072572,-0.013108718692475037,-0.00011156356334021309,True
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.0022823176631763037,-0.005772309712634685,0.0013190136952167184,False
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase + remove SASRec,MRR,-0.0016626183714614114,-0.004933870146754258,0.0016952214404015015,False
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.0017850170134434094,-0.005131923913649802,0.00836726725051598,False
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.012160428404083226,0.005187705695319908,0.019078763875718184,True
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,-0.0015169288586306066,-0.006202435064423377,0.003053480103389119,False
+smoothed,test,target_seen,Seen,17927,Purchase + add SASRec,Purchase-only SASRec,MRR,-0.006377504563221715,-0.01074182637339278,-0.002017524989140383,True
+smoothed,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.009315557538907792,0.0028448708651754337,0.015618898867629832,True
+smoothed,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.018742678641155797,0.01204747029620126,0.02577257767613097,True
+smoothed,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.000765388804545696,-0.0036614793676770594,0.00503137374604756,False
+smoothed,test,target_seen,Seen,17927,Purchase + remove SASRec,Purchase-only SASRec,MRR,-0.004714886191760247,-0.009102962744378704,-0.0005174949973943184,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.07971216600658225,0.07257070340826687,0.08707536118703631,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.07173537122775701,0.06392452724940036,0.07943325709823172,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.06904826779327304,0.0639173737704779,0.07417005625845956,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Behavior-aware SASRec,MRR,0.06557088365129343,0.06083661322715772,0.07034639278595199,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,HitRate@5,0.09945891671779997,0.09198276342946395,0.1069908517878061,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,HitRate@10,0.06833268254588051,0.06063340213086406,0.07614213197969544,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,NDCG@10,0.08682991005042354,0.08158168636637292,0.09205335273327445,True
+smoothed,test,target_seen,Seen,17927,Full + Category SASRec,Popularity,MRR,0.08708331263367311,0.08192749517378153,0.09201746459972701,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.000282326369282891,5.6465273856578205e-05,0.000564652738565782,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.0009599096555618294,0.0005081874647092038,0.0014130434782608618,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.0003908898662563031,0.00020262034313779697,0.0006107426017518245,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.004796503181059377,0.0046400758685081886,0.004989853998212674,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,HitRate@5,0.000282326369282891,5.6465273856578205e-05,0.000564652738565782,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,HitRate@10,0.0009599096555618294,0.0005081874647092038,0.0014130434782608618,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,NDCG@10,0.0003908898662563031,0.00020262034313779697,0.0006107426017518245,True
+smoothed,test,target_seen,Unseen,17710,Behavior-aware SASRec,Popularity,MRR,0.005095240781553506,0.0049366812404300275,0.0052884060348396865,True
+smoothed,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,HitRate@5,0.0,0.0,0.0,False
+smoothed,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,HitRate@10,0.0,0.0,0.0,False
+smoothed,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,NDCG@10,0.0,0.0,0.0,False
+smoothed,test,target_seen,Unseen,17710,Purchase-only SASRec,Popularity,MRR,0.0002987376004941575,0.0002864854545759928,0.0003117073798567841,True
+smoothed,test,target_seen,Unseen,17710,LightFM,Popularity,HitRate@5,0.0,0.0,0.0,False
+smoothed,test,target_seen,Unseen,17710,LightFM,Popularity,HitRate@10,0.0,0.0,0.0,False
+smoothed,test,target_seen,Unseen,17710,LightFM,Popularity,NDCG@10,0.0,0.0,0.0,False
+smoothed,test,target_seen,Unseen,17710,LightFM,Popularity,MRR,0.0,0.0,0.0,False
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,0.0015245623941276115,0.0009034443817052513,0.0021456804065499717,True
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,0.0047430830039525695,0.0036702428006775835,0.0058723884810841336,True
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,0.0017678311909538537,0.0013430139051399282,0.0021947675727333202,True
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase + remove SASRec,MRR,0.0032110253762787032,0.0029280925306054036,0.003508474002838722,True
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.0016939582156973462,0.001129305477131564,0.0023150762281197064,True
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.005138339920948616,0.004121964991530209,0.006211180124223602,True
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.0019134555625260942,0.0015093220838395633,0.002332786492606322,True
+smoothed,test,target_seen,Unseen,17710,Purchase + add SASRec,Purchase-only SASRec,MRR,0.007926823057523265,0.007649592782237757,0.008216128738427737,True
+smoothed,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.0001693958215697346,0.0,0.0003952569169960474,False
+smoothed,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.0003952569169960474,0.00011293054771315641,0.0007340485601355167,True
+smoothed,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.00014562437157224014,5.0076386630973554e-05,0.00026501630212943884,True
+smoothed,test,target_seen,Unseen,17710,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.004715797681244484,0.004619634226228359,0.004823293166405578,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.052004517221908526,0.04878599661208357,0.05539243365330322,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.10316205533596838,0.09864483342744212,0.10779220779220779,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.04547557775769282,0.043318515259727,0.04765537377333598,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Behavior-aware SASRec,MRR,0.03565593639090453,0.03406922954593015,0.037207422666896986,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,HitRate@5,0.052286843591191415,0.04906832298136646,0.05567476002258611,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,HitRate@10,0.1041219649915302,0.09954686617730096,0.10869706380575944,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,NDCG@10,0.045866467623949116,0.04370029751045126,0.04802375035151551,True
+smoothed,test,target_seen,Unseen,17710,Full + Category SASRec,Popularity,MRR,0.04075117717245798,0.039156156634460995,0.04228971749697392,True
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,-0.0861244019138756,-0.11084529505582137,-0.06220095693779904,True
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,-0.01674641148325359,-0.03668261562998405,0.0023923444976076554,False
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,-0.10488321795709149,-0.1247431018607549,-0.08458480419342879,True
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Purchase-only SASRec,MRR,-0.1286008186850548,-0.1511955330771989,-0.10548966810404566,True
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,HitRate@5,0.405103668261563,0.3748006379585327,0.4338317384370015,True
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,HitRate@10,0.35566188197767146,0.3253588516746411,0.3827751196172249,True
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,NDCG@10,0.35170823122906725,0.33091834187813557,0.3714022876191785,True
+smoothed,test,repeat_purchase,Bought before,1254,Behavior-aware SASRec,Popularity,MRR,0.3339395072284834,0.31254975382421246,0.3546340411917885,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,HitRate@5,0.49122807017543857,0.46012759170653905,0.5215311004784688,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,HitRate@10,0.372408293460925,0.3428827751196172,0.4003389154704943,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,NDCG@10,0.4565914491861587,0.4331731119066135,0.479599884199202,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase-only SASRec,Popularity,MRR,0.46254032591353794,0.43844509182310776,0.4862953784546237,True
+smoothed,test,repeat_purchase,Bought before,1254,LightFM,Popularity,HitRate@5,0.06698564593301436,0.051036682615629984,0.08375199362041458,True
+smoothed,test,repeat_purchase,Bought before,1254,LightFM,Popularity,HitRate@10,0.024720893141945772,0.007177033492822967,0.043859649122807015,True
+smoothed,test,repeat_purchase,Bought before,1254,LightFM,Popularity,NDCG@10,0.06509869818454866,0.05541922766330894,0.07480808558867384,True
+smoothed,test,repeat_purchase,Bought before,1254,LightFM,Popularity,MRR,0.07418155780462475,0.06431011747097919,0.08426017801306732,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,0.03508771929824561,0.01036682615629984,0.05901116427432217,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,0.027910685805422646,0.005582137161084529,0.050239234449760764,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,0.022552189782892588,0.006157022097210326,0.03896701607180859,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase + remove SASRec,MRR,0.018492547885995154,-7.065228356725252e-05,0.036111994679719754,False
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,-0.1762360446570973,-0.20414673046251994,-0.14912280701754385,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,-0.09250398724082935,-0.11642743221690591,-0.0685805422647528,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,-0.2107409315577463,-0.23279289894675756,-0.18844370700714608,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + add SASRec,Purchase-only SASRec,MRR,-0.23958695316331957,-0.2636031124268819,-0.21592576482731596,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,-0.2113237639553429,-0.24082934609250398,-0.18421052631578946,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,-0.12041467304625199,-0.14274322169059012,-0.09728867623604466,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,-0.23329312134063887,-0.25507504291875355,-0.21084695085739166,True
+smoothed,test,repeat_purchase,Bought before,1254,Purchase + remove SASRec,Purchase-only SASRec,MRR,-0.258079501049315,-0.28259808342510534,-0.2340939540887533,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.11323763955342903,0.08849681020733653,0.13875598086124402,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.05263157894736842,0.031877990430622005,0.07338516746411473,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.11568583987585035,0.09476723859412745,0.13600912280798058,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Behavior-aware SASRec,MRR,0.13229020327543975,0.10824484903532852,0.15491932118898158,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,HitRate@5,0.518341307814992,0.48883572567783096,0.5462719298245613,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,HitRate@10,0.4082934609250399,0.37799043062200954,0.4354066985645933,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,NDCG@10,0.46739407110491715,0.44551861105745544,0.4878348690615665,True
+smoothed,test,repeat_purchase,Bought before,1254,Full + Category SASRec,Popularity,MRR,0.46622971050392303,0.4433346495604151,0.48829082362961707,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,HitRate@5,0.007416455806648635,0.004100863798970422,0.01076185905825553,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,HitRate@10,0.009772271180525259,0.006194194805572521,0.013349620451967543,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,NDCG@10,0.007383826430260606,0.005269000942676504,0.009498197799769948,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Purchase-only SASRec,MRR,0.008807894356816797,0.006837655630915364,0.010772430926794368,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,HitRate@5,-0.004333536922316261,-0.0073292033853939445,-0.0013378704592385772,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,HitRate@10,-0.01425122880493267,-0.01759663205653957,-0.010848384375999767,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,NDCG@10,-0.003354796314629596,-0.00531128936906693,-0.0015258749485445283,True
+smoothed,test,repeat_purchase,New to user,34383,Behavior-aware SASRec,Popularity,MRR,0.001661573642320771,-0.00010682301971771985,0.0033999387564722337,False
+smoothed,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,HitRate@5,-0.011749992728964896,-0.014774743332460809,-0.008579821423377832,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,HitRate@10,-0.02402349998545793,-0.027368176133554373,-0.020765349155105722,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,NDCG@10,-0.010738622744890127,-0.012586107231468817,-0.00892474846983696,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase-only SASRec,Popularity,MRR,-0.007146320714496126,-0.008867564056387497,-0.005359857756466221,True
+smoothed,test,repeat_purchase,New to user,34383,LightFM,Popularity,HitRate@5,0.0010179449146380478,-0.0006405781927115143,0.002908414041822994,False
+smoothed,test,repeat_purchase,New to user,34383,LightFM,Popularity,HitRate@10,-0.0013087863188203472,-0.0034617398132798186,0.0008434400721286683,False
+smoothed,test,repeat_purchase,New to user,34383,LightFM,Popularity,NDCG@10,0.002130931524975073,0.0011831375001485945,0.0030115675500445795,True
+smoothed,test,repeat_purchase,New to user,34383,LightFM,Popularity,MRR,0.002041255003945317,0.0012321626107931953,0.002854718547169089,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,HitRate@5,-0.004420789343570951,-0.007359014629322631,-0.0015705435825844167,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,HitRate@10,-0.0020068056888578657,-0.005351481836954309,0.0013378704592385772,False
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,NDCG@10,-0.001101918516235236,-0.0029169218100956523,0.000711506202567647,False
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase + remove SASRec,MRR,0.00011260927841286228,-0.0015942249604344314,0.0017768872915726788,False
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,HitRate@5,0.008230811738359073,0.004827240205915714,0.011313730622691446,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,HitRate@10,0.012360759677747725,0.008667073844632523,0.015967193089608235,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,NDCG@10,0.007880709726814976,0.005795570696529231,0.009905662465281628,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + add SASRec,Purchase-only SASRec,MRR,0.009495871544387033,0.007515632043590874,0.011346477021899047,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,HitRate@5,0.012651601081930024,0.00953959805717942,0.01570616292935462,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,HitRate@10,0.01436756536660559,0.010877468516417996,0.017712968618212487,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,NDCG@10,0.008982628243050223,0.007006980775613987,0.01092483552569209,True
+smoothed,test,repeat_purchase,New to user,34383,Purchase + remove SASRec,Purchase-only SASRec,MRR,0.009383262265974227,0.00745667011603238,0.011217496144924616,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,HitRate@5,0.0642177820434517,0.06011691824448129,0.06837681412325859,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,HitRate@10,0.08861937585434662,0.08434328010935636,0.09344734316377279,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,NDCG@10,0.05520550084676864,0.05256410351143553,0.05797673702618872,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Behavior-aware SASRec,MRR,0.0477289343510526,0.045252498729675995,0.050301039147868196,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,HitRate@5,0.059884245121135445,0.055840095395980574,0.06401492016403455,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,HitRate@10,0.07436814704941395,0.06991754646191432,0.07890600005816828,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,NDCG@10,0.05185070453213893,0.0492222259221275,0.05449543404903359,True
+smoothed,test,repeat_purchase,New to user,34383,Full + Category SASRec,Popularity,MRR,0.04939050799337441,0.047040938566547064,0.05190133603928763,True
