@@ -1,97 +1,97 @@
-# DS5500_RecSys
-## Behavior-Aware Sequential Recommendation for Next Purchase Prediction
+# Predicting What Shoppers Buy Next: When Does Personalization Pay Off?
 
-## Abstract
+DS5500 Capstone, Team 13, Northeastern University: Yixuan Zou, Xiaobai Li, Sonika Puvvada, Bhakti Vipul Pasnani.
+Sponsor: Dr. Kylie Bemis.
 
-Online retailers often have limited insight into what customers are likely to buy next because purchases are relatively infrequent and only reflect intent after a transaction occurs. As a result, recommendations based mainly on purchase history may rely on older preferences and miss products a user is currently considering. Cart activity may offer a more immediate signal of changing intent, but retailers need to know whether that added information actually improves recommendations enough to justify the extra engineering effort. It is also important to understand whether the usefulness of cart behavior is consistent across products or varies by category.
+## What this project does
 
-This project will test whether incorporating cart history improves next-purchase recommendations compared with using purchase history alone. We will use the Synerise RecSys 2025 dataset, which contains six months of anonymized real-world retail interactions and product information, including purchases, cart actions, searches, visits, category IDs, and price buckets. Because the dataset was released for a recommendation challenge, much of the original business context is anonymized, including the identities of specific products and categories. We will compare purchase-only recommendations with behavior-aware versions that also use cart activity, evaluate whether this additional information helps rank the product a user eventually purchases more highly, and examine whether the effect of cart behavior differs across anonymized product categories.
+Online retailers have far more cart activity than purchases. We test whether cart additions, cart removals and product categories help predict a shopper's next purchase better than purchase history alone, and better than a simple best-sellers list. We use six months of the Synerise RecSys 2025 data. Models learn from activity before November 10, 2022. Validation covers November 10–24 and testing covers November 24 to December 8.
 
-## Repository Structure
+Every model ranks the same 101 products for each shopper: the product they actually bought next plus 100 comparison products. We use two candidate sets. The **uniform** set draws comparison products uniformly at random. The **harder** set draws them with weight √(purchase count + 1). The models are popularity, LightFM, purchase-only SASRec, and SASRec variants that add cart events, product categories, or both.
 
-```
-DS5500_RecSys/
-├── README.md                       # This file (proposal + how to run)
-├── .gitignore                      # Ignores data/, *.parquet, *.csv, notebook checkpoints
-├── evaluation_utils.py             # Shared HitRate@10, NDCG@10, and MRR
-├── DataIngestion_Subsample.ipynb   # Step 1: ingest, dedup, filter to K≥5 active users
-├── Step1_SequenceConstruction.ipynb
-├── Step2_CandidateSampling_PopularityBaseline.ipynb
-├── Step2b_Popularity_Test_Evaluation.ipynb
-├── Step3_LightFM_PurchaseOnlyBaseline.ipynb
-├── Step4_SASRec.ipynb
-├── preliminary_eda.ipynb           # Broad sparsity / cart-availability EDA
-├── event_level_eda.ipynb           # Per-user sequence lengths, recency windows
-├── Cart_to_Purchase_EDA.ipynb      # Cart→purchase conversion + time-gap EDA
-├── ItemCategoryEDA.ipynb           # Item popularity + category clustering
-├── preliminary_results_combined.png
-├── artifacts/                      # sequences_and_splits.pkl, shared_evaluation_candidates.pkl
-└── figures/                        # PNG outputs written by the EDA notebooks
-```
+## Main results (test set)
 
-Notebooks are not run in a fixed order beyond Step 1 → EDA; each EDA notebook loads the `*_subsampled.parquet` files (gitignored) produced by `DataIngestion_Subsample.ipynb`, but not all from the same location — see the path caveat below.
+- **Cart activity helps a little, depending on how histories are built.** With a 24-hour gap before each training target, cart-aware SASRec gains 2.2 HitRate@10 points over purchase-only SASRec with uniform candidates (95% interval 1.8 to 2.6), and 0.9 points with harder candidates. Without the gap it gains nothing. No cart-only model beats popularity overall.
+- **Categories help most.** Full + category beats popularity by 4.0 HitRate@10 points with uniform candidates and by 8.6 points with harder candidates.
+- **Why popularity stays competitive:**
+  - Most shoppers have short purchase histories.
+  - Only 4.5% of test targets are repeat purchases.
+  - Half of the test targets (49.7%) were never bought by anyone before November 10. Of the models we split this way, only Full + category ranks a real share of these in its top 10: 13.7% with uniform candidates, while every other model is below 1%.
 
-## Notebooks
+See Report 3 (December 11, 2026) for the full analysis and limitations.
 
-| Notebook | Purpose |
+## Data
+
+The raw data is not in this repository. The `.gitignore` excludes `data/` and `*.parquet`. Download the Synerise RecSys 2025 files from [https://recsys.synerise.com/](https://recsys.synerise.com/). Column definitions are in the organizers' repository, [https://github.com/Synerise/recsys2025](https://github.com/Synerise/recsys2025).
+
+The pipeline uses `product_buy.parquet`, `add_to_cart.parquet` and `remove_from_cart.parquet`. Category IDs come from `product_properties.parquet`.
+
+## Repository layout
+
+| File | Purpose |
 |---|---|
-| `DataIngestion_Subsample.ipynb` | Step 1: ingest raw events, define active users (K≥5), write `data/subsampled/` |
-| `preliminary_eda.ipynb` | Broad preliminary EDA (sparsity, cart availability) |
-| `event_level_eda.ipynb` | Per-user sequence lengths, 7/14/30-day recency windows |
-| `Cart_to_Purchase_EDA.ipynb` | Dedicated cart→purchase conversion rate + time-gap EDA (hypothesis signal) |
-| `ItemCategoryEDA.ipynb` | Item popularity, category distribution, category clustering |
-| `Step1_SequenceConstruction.ipynb` | Splits, targets, histories, and the item vocabulary. Writes `artifacts/sequences_and_splits.pkl` |
-| `Step2_CandidateSampling_PopularityBaseline.ipynb` | Candidate lists, popularity baseline, and the shared metric code in `evaluation_utils.py`. Writes `artifacts/shared_evaluation_candidates.pkl` |
-| `Step2b_Popularity_Test_Evaluation.ipynb` | Popularity scores on the held-out test users |
-| `Step3_LightFM_PurchaseOnlyBaseline.ipynb` | Purchase-only LightFM baseline |
-| `Step4_SASRec.ipynb` | Purchase-only and behavior-aware SASRec |
+| `DataIngestion_Subsample.ipynb` | Cleaning, de-duplication, and the K ≥ 5 active-user cohort |
+| `Step1_SequenceConstruction.ipynb` | Temporal split, targets, histories and item vocabulary. Writes `artifacts/sequences_and_splits.pkl` |
+| `Step2_CandidateSampling_PopularityBaseline.ipynb` | Uniform candidate lists and the popularity baseline. Writes `artifacts/shared_evaluation_candidates.pkl` |
+| `evaluation_utils.py` | Shared HitRate@10, NDCG@10 and MRR code |
+| `Step2b_Popularity_Test_Evaluation.ipynb` | Popularity on the test shoppers |
+| `Step3_LightFM_PurchaseOnlyBaseline.ipynb` | LightFM baseline (WARP loss) |
+| `Step4_SASRec.ipynb` | Purchase-only and cart-aware SASRec, main setting (24-hour training gap) |
+| `Step4_SASRec_no_gap.ipynb` | The same models without the training gap |
+| `Step5_HarderCandidateEvaluation.ipynb`, `Step5b_SmoothedPopularitySampling.ipynb` | Harder candidate lists |
+| `Step6_HarderCandidateBaselineEvaluation.ipynb` | Popularity and LightFM on the harder lists |
+| `Step4_SASRec_smoothed_harder_candidate.ipynb` | SASRec selected and tested on the harder lists |
+| `Step4_SASRec_blend.ipynb` | SASRec blended with popularity on the harder lists |
+| `DS5500_SASRec_ablations_smoothed_eval.ipynb` | Re-scores the saved Purchase + add, Purchase + remove and Full + category checkpoints on the harder lists (evaluation only) |
+| `Step8_RepeatVsNewPurchaseAnalysis.ipynb` | Repeat vs. new purchases (Report Section 4.6) |
+| `Step7_UserGroupAnalysis.ipynb` | Seen vs. unseen targets, shopper groups, and every paired bootstrap interval in the report |
+| `preliminary_eda.ipynb`, `event_level_eda.ipynb`, `Cart_to_Purchase_EDA.ipynb`, `ItemCategoryEDA.ipynb` | Exploratory analysis |
+| `Behavior_Aware_SASRec.ipynb` | Early exploratory run, **not used in the report**: its evaluation histories included events inside the evaluation window (Report Appendix C.2) |
+| `artifacts/` | Saved splits, candidate lists, per-shopper results (`*_user_results.csv`, `*_target_ranks.csv`) and Step7 outputs (`analysis_metrics.csv`, `analysis_differences.csv`) |
+| `figures/` | Figures written by the notebooks |
 
-## How to Run
+## How to reproduce
 
-The raw dataset is not bundled with the repo (see `.gitignore` → `data/`, `*.parquet`). Download the [Synerise RecSys 2025 dataset](https://synerise.com/recsys-2025-challenge/) parquet files before running anything. The same release is available at [https://recsys.synerise.com/](https://recsys.synerise.com/); column definitions are in the organizers’ repo, [https://github.com/Synerise/recsys2025](https://github.com/Synerise/recsys2025). This pipeline uses `product_buy.parquet`, `add_to_cart.parquet`, and `remove_from_cart.parquet`.
+Run the notebooks from the repository root in this order. This is the same order as Report Appendix B.
 
-> **Path caveat:** the notebooks do not share one consistent data path today. Each notebook has its own hard-coded paths, so you will likely need to adjust them (or your working directory) before the notebook will run. The exact defaults, read from each notebook's loading cell, are:
->
-> | Notebook | Data location it expects |
-> |---|---|
-> | `DataIngestion_Subsample.ipynb` | Reads `/data/raw/`, writes `/data/subsampled/` |
-> | `Cart_to_Purchase_EDA.ipynb` | Tries `/content/subsampled`, `/data/subsampled`, `~/data/subsampled` (first match wins) |
-> | `ItemCategoryEDA.ipynb` | `data/*_subsampled.parquet` and `data/product_properties.parquet` (relative to notebook working directory) |
-> | `event_level_eda.ipynb` | `*_subsampled.parquet` directly in the current directory (`DATA_DIR = Path(".")`) |
-> | `preliminary_eda.ipynb` | Raw `*.parquet` files in the current directory (not subsampled) |
->
-> After running `DataIngestion_Subsample.ipynb`, the simplest path is to copy or symlink `/data/subsampled/*_subsampled.parquet` into a `data/` folder next to the notebook you want to run (for `ItemCategoryEDA.ipynb`), or into the notebook's working directory (for `event_level_eda.ipynb`).
+1. `DataIngestion_Subsample`: cleaning and the K ≥ 5 cohort.
+2. `Step1_SequenceConstruction`: splits, targets, histories and the item vocabulary. Writes `sequences_and_splits.pkl`.
+3. `Step2_CandidateSampling_PopularityBaseline`: uniform candidate lists and popularity. Writes `shared_evaluation_candidates.pkl`.
+4. `Step2b_Popularity_Test_Evaluation` and `Step3_LightFM_PurchaseOnlyBaseline`.
+5. `Step4_SASRec` and `Step4_SASRec_no_gap`.
+6. `Step5_HarderCandidateEvaluation`, `Step5b_SmoothedPopularitySampling` and `Step6_HarderCandidateBaselineEvaluation`: the harder candidate lists and the baselines' scores on them.
+7. `Step4_SASRec_smoothed_harder_candidate` and `Step4_SASRec_blend`: SASRec on the harder lists.
+   - The cart and category variants (Report Section 3.5) use the main Step 4 configuration. `DS5500_SASRec_ablations_smoothed_eval` scores the Purchase + add, Purchase + remove and Full + category checkpoints on the harder lists.
+8. `Step8_RepeatVsNewPurchaseAnalysis`: Section 4.6. It also saves the baselines' ranks on the harder lists.
+9. `Step7_UserGroupAnalysis`: Sections 4.2 and 4.5 and Appendix C.3.
 
-1. **Run Step 1** (`DataIngestion_Subsample.ipynb`) to produce the K≥5 active-user subsample. This writes the `*_subsampled.parquet` files the other EDA notebooks load.
-2. **Then open any EDA notebook.** Figures are written to `figures/*.png` (or the notebook working directory); the commit-worthy outputs are checked in under `figures/`.
+Every modeling notebook after Step 2 loads the two saved files and scores the same saved candidate lists. Random steps use seed 42.
 
-### Modeling run order
+Step7 needs only `sequences_and_splits.pkl` and the per-shopper result files in `artifacts/`, so its intervals can be recomputed without retraining. A missing file is skipped. To add a model, add one line to `RESULT_FILES` in the notebook.
 
-After the K ≥ 5 cohort exists, run the modeling notebooks from the repository root in this order:
-
-1. **`DataIngestion_Subsample.ipynb`** — cleaning and the K ≥ 5 cohort.
-2. **`Step1_SequenceConstruction.ipynb`** — splits, targets, histories, and the item vocabulary.
-3. **`Step2_CandidateSampling_PopularityBaseline.ipynb`** — candidate lists, popularity, and the shared metric code in `evaluation_utils.py`.
-4. **`Step2b_Popularity_Test_Evaluation.ipynb`**.
-5. **`Step3_LightFM_PurchaseOnlyBaseline.ipynb`** and **`Step4_SASRec.ipynb`** — the LightFM and SASRec notebooks.
-
-Steps 1 and 2 write `artifacts/sequences_and_splits.pkl` and `artifacts/shared_evaluation_candidates.pkl`. LightFM and SASRec load those files and score the same candidates with `evaluation_utils.py`. In the LightFM notebook, keep `RUN_FINAL_TEST = False` while tuning, then set it to `True` and rerun only the final test cell.
+SASRec uses CUDA when PyTorch can see a GPU, and the CPU otherwise. GPU training is not fully deterministic, so reruns can differ slightly from the reported numbers: about 0.1–0.2 points on test (Report Appendix C.2).
 
 ## Requirements
 
-Notebooks use `pandas`, `numpy`, `matplotlib`, `scikit-learn`, and `pyarrow` (for parquet I/O). No pinned `requirements.txt` exists yet — see Open Work below.
-
-Modeling notebooks also use `scipy` and `lightfm` (`Step3_LightFM_PurchaseOnlyBaseline.ipynb`; `lightfm-next` on newer Python, same `lightfm` import), and `torch` plus `tqdm` (`Step4_SASRec.ipynb`). Category EDA also uses `seaborn`. Install LightFM into the same environment as the notebook kernel, then restart the kernel:
+- All notebooks: `pandas`, `numpy`, `matplotlib`, `scikit-learn` and `pyarrow`.
+- `Step3_LightFM_PurchaseOnlyBaseline.ipynb`: `scipy` and `lightfm`. On newer Python, install `lightfm-next`, which uses the same `lightfm` import.
+- SASRec notebooks: `torch` and `tqdm`.
+- Category EDA: `seaborn`.
 
 ```bash
 python -m pip install lightfm
 ```
 
-SASRec uses CUDA when PyTorch can see a GPU, and CPU otherwise.
+Install LightFM into the same environment as the notebook kernel, then restart the kernel.
 
-## Status & Open Work
+### Data paths in the EDA notebooks
 
-- The ingestion and EDA notebooks for the hypothesis are present (see `figures/` and each notebook's takeaways).
-- **Modeling phase** is the next milestone: build a purchase-history-only baseline and a cart-aware model, with temporal train/test splits and ranking metrics (Recall@K, NDCG@K), following the controlled-experiment setup described in `ItemCategoryEDA.ipynb` §4.
-- Follow-ups worth tracking: add `pyproject.toml` + `pytest`, a CI workflow, refactor notebook logic into a `ds5500_recsys/` package, and normalize the per-notebook data paths above into one shared config.
-- Modeling notebooks are now in the repo: popularity (`Step2` / `Step2b`), purchase-only LightFM (`Step3`), and purchase-only plus behavior-aware SASRec (`Step4`). They share the Step 1–2 artifacts and `evaluation_utils.py` (HitRate@10, NDCG@10, MRR).
+The EDA notebooks do not share one data path, so you may need to adjust them before running:
+
+| Notebook | Data location it expects |
+|---|---|
+| `DataIngestion_Subsample.ipynb` | Reads `/data/raw/`, writes `/data/subsampled/` |
+| `Cart_to_Purchase_EDA.ipynb` | Tries `/content/subsampled`, `/data/subsampled`, `~/data/subsampled` (first match wins) |
+| `ItemCategoryEDA.ipynb` | `data/*_subsampled.parquet` and `data/product_properties.parquet`, relative to the notebook's working directory |
+| `event_level_eda.ipynb` | `*_subsampled.parquet` in the current directory |
+| `preliminary_eda.ipynb` | Raw `*.parquet` files in the current directory |
